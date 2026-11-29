@@ -21,7 +21,9 @@ WORKDIR /repo
 COPY global.json Directory.Build.props Directory.Packages.props ./
 COPY src ./src
 COPY apps/server ./apps/server
-RUN dotnet publish apps/server/PbiOps.Server.csproj -c Release -a $TARGETARCH -o /out
+# The OpenAPI document is committed in packages/api-client and checked by CI. Generating it here
+# would load the server built for the target processor, which fails when that is not this one.
+RUN dotnet publish apps/server/PbiOps.Server.csproj -c Release -a $TARGETARCH -o /out -p:OpenApiGenerateDocuments=false
 
 # 3. Runtime: one process serving the API and the admin UI
 FROM mcr.microsoft.com/dotnet/aspnet:10.0
