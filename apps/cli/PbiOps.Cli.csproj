@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <AssemblyName>pbi-ops</AssemblyName>
+    <RootNamespace>PbiOps.Cli</RootNamespace>
+    <!-- Installed with "dotnet tool install", and run as "pbi-ops". -->
+    <PackAsTool>true</PackAsTool>
+    <ToolCommandName>pbi-ops</ToolCommandName>
+    <PackageId>PbiOps.Cli</PackageId>
+    <Description>The command line for PBI-Ops: ask a PBI-Ops server about its customers, reports and findings, start an import, export a report to a file, and publish a new release of a report.</Description>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <RollForward>Major</RollForward>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Include="README.md" Pack="true" PackagePath="/" />
+  </ItemGroup>
+
+</Project>

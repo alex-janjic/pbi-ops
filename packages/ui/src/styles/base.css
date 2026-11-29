@@ -1,0 +1,130 @@
+/*
+ * Base layer: the parts of the page nobody draws but everybody sees.
+ */
+
+@layer base {
+  * {
+    border-color: var(--line);
+  }
+
+  html {
+    font-family: var(--font-sans);
+    font-size: 100%;
+    -webkit-text-size-adjust: 100%;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    scrollbar-color: var(--line-strong) transparent;
+    scrollbar-width: thin;
+    scroll-padding-top: 5rem;
+  }
+
+  body {
+    background: var(--canvas);
+    color: var(--ink);
+    font-size: 0.875rem;
+    line-height: 1.45;
+    caret-color: var(--blue);
+    accent-color: var(--ink);
+  }
+
+  ::selection {
+    background: var(--brand);
+    color: var(--brand-ink);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--blue);
+    outline-offset: 2px;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    text-wrap: balance;
+  }
+
+  p {
+    text-wrap: pretty;
+  }
+
+  a {
+    text-underline-offset: 0.2em;
+    text-decoration-thickness: 0.06em;
+  }
+
+  code,
+  kbd,
+  samp,
+  pre {
+    font-family: var(--font-mono);
+    font-size: 0.925em;
+  }
+
+  /*
+   * Numbers that sit in columns line up. Opt in per element: the grotesk's
+   * tabular feature also widens punctuation, so it must not touch prose.
+   */
+  [data-numeric] {
+    font-variant-numeric: tabular-nums;
+  }
+
+  ::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: var(--line-strong);
+    border: 2px solid transparent;
+    background-clip: content-box;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: var(--ink-muted);
+    border: 2px solid transparent;
+    background-clip: content-box;
+  }
+
+  /* Motion switched off for captures: see lib/motion.ts. */
+  [data-motion="off"] *,
+  [data-motion="off"] *::before,
+  [data-motion="off"] *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+}
+
+/* The vignette ground: a field of evenly spaced dots, one dot per fleet cell. */
+@utility dot-grid {
+  background-image: radial-gradient(circle at 1px 1px, var(--dot) 1px, transparent 1.5px);
+  background-size: var(--dot-gap, 24px) var(--dot-gap, 24px);
+}
+
+/* Unknown is drawn, not coloured: diagonal hatch means "we do not know". */
+@utility hatch {
+  background-image: repeating-linear-gradient(
+    135deg,
+    var(--neutral-solid) 0 1.5px,
+    transparent 1.5px 5px
+  );
+}
+
+/* Mono for things that are data: IDs, hashes, versions, counts. */
+@utility type-data {
+  font-family: var(--font-mono);
+  font-size: 0.8125rem;
+  line-height: 1.4;
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: "calt" 0;
+}

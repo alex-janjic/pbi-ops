@@ -1,0 +1,210 @@
+/*
+ * PBI-Ops design tokens.
+ *
+ * One source of truth for the admin UI and the landing page. Values are OKLCH
+ * so tints stay on-hue across light and dark. Run `npm run check:contrast`
+ * after changing any colour here.
+ *
+ * Colour roles, and why each hue has its job:
+ *   ink     deep Fabric teal. Low-arousal blue-green reads as stable and safe;
+ *           it carries text, the shell and the primary button.
+ *   brand   Power BI yellow. The highest-luminance hue, so it wins attention at
+ *           a glance. Kept scarce in the app (under 2% of a screen): the mark,
+ *           selection, celebration, the moving front of a rollout. The landing
+ *           page may give it one whole region. Never a warning, never text on
+ *           light.
+ *   blue    Fleet blue. Blue is the most consistently trusted and "competent"
+ *           hue; it marks everything interactive or in motion: links, focus,
+ *           running work.
+ *   green / orange / red
+ *           Learned conventions for healthy, needs you, failed. Orange asks for
+ *           attention without the avoidance response red triggers, so red stays
+ *           rare and means it.
+ *   neutral No colour means no knowledge: unknown, stale, skipped, retired.
+ */
+
+:root {
+  color-scheme: light;
+
+  /* Grounds */
+  --canvas: oklch(0.985 0.006 98); /* app ground: near-neutral so data stays legible */
+  --paper: oklch(0.972 0.02 98); /* landing ground: ivory tinted from the brand yellow */
+  --surface: oklch(0.998 0.003 98); /* cards, tables, inputs */
+  --surface-raised: oklch(1 0 0); /* popovers, dialogs, menus */
+
+  /* Ink */
+  --ink: oklch(0.27 0.045 196);
+  --ink-soft: oklch(0.42 0.035 196);
+  --ink-muted: oklch(0.52 0.025 196);
+  --ink-inverse: oklch(0.972 0.02 98);
+
+  /* Lines */
+  --line: oklch(0.905 0.012 170);
+  --line-strong: oklch(0.8 0.02 185);
+
+  /* Mist: the sage panel behind vignettes, hover grounds, secondary fills */
+  --mist: oklch(0.928 0.024 178);
+  --mist-soft: oklch(0.96 0.014 178);
+  --mist-deep: oklch(0.865 0.034 178);
+
+  /* Brand and interactive */
+  --brand: oklch(0.846 0.172 93.5); /* Power BI yellow; renders as #F2C90B */
+  --brand-deep: oklch(0.76 0.158 88);
+  --brand-ink: oklch(0.27 0.045 196);
+  --blue: oklch(0.53 0.15 250); /* Fluent blue; renders as #006EBE */
+  --blue-deep: oklch(0.45 0.15 252);
+  --blue-soft: oklch(0.95 0.03 245);
+
+  /* Fields: whole-region colours for landing sections and category tags */
+  --field-yellow: oklch(0.94 0.075 97);
+  --field-teal: oklch(0.92 0.045 182);
+  --field-blue: oklch(0.915 0.045 240);
+  --field-coral: oklch(0.905 0.055 42);
+  --field-ink: oklch(0.27 0.045 196);
+  --field-ink-soft: oklch(0.4 0.04 196);
+
+  /* Status. Each has: fg (text + icon), solid (dots, fills), bg (tint), line. */
+  --healthy-fg: oklch(0.43 0.115 152);
+  --healthy-solid: oklch(0.6 0.15 152);
+  --healthy-bg: oklch(0.957 0.04 152);
+  --healthy-line: oklch(0.86 0.07 152);
+
+  --attention-fg: oklch(0.46 0.115 58);
+  --attention-solid: oklch(0.66 0.16 56);
+  --attention-bg: oklch(0.957 0.045 75);
+  --attention-line: oklch(0.86 0.08 68);
+
+  --critical-fg: oklch(0.47 0.18 27);
+  --critical-solid: oklch(0.58 0.21 27);
+  --critical-bg: oklch(0.957 0.03 25);
+  --critical-line: oklch(0.87 0.06 25);
+
+  --running-fg: oklch(0.45 0.15 252);
+  --running-solid: oklch(0.58 0.16 250);
+  --running-bg: oklch(0.95 0.03 245);
+  --running-line: oklch(0.86 0.06 245);
+
+  --neutral-fg: oklch(0.42 0.035 196);
+  --neutral-solid: oklch(0.64 0.02 196);
+  --neutral-bg: oklch(0.955 0.008 180);
+  --neutral-line: oklch(0.8 0.02 185);
+
+  --destructive: oklch(0.53 0.2 27);
+  --destructive-deep: oklch(0.46 0.19 27);
+
+  /* Shell: the coloured rail */
+  --rail: oklch(0.27 0.045 196);
+  --rail-fg: oklch(0.955 0.014 98);
+  --rail-muted: oklch(0.79 0.03 185);
+  --rail-hover: oklch(0.33 0.05 196);
+  --rail-active: oklch(0.37 0.055 196);
+  --rail-line: oklch(0.36 0.045 196);
+
+  /* Data series, in assignment order */
+  --series-1: oklch(0.53 0.15 250);
+  --series-2: oklch(0.62 0.11 185);
+  --series-3: oklch(0.76 0.158 88);
+  --series-4: oklch(0.63 0.16 40);
+  --series-5: oklch(0.55 0.14 300);
+
+  /* Depth. Flat at rest; shadow only when something leaves the page plane. */
+  --shadow-raise: 0 1px 2px oklch(0.27 0.045 196 / 0.06), 0 6px 16px -4px oklch(0.27 0.045 196 / 0.1);
+  --shadow-float: 0 2px 6px oklch(0.27 0.045 196 / 0.08), 0 16px 40px -8px oklch(0.27 0.045 196 / 0.2);
+
+  /* Dot grid ink (the vignette ground) */
+  --dot: oklch(0.27 0.045 196 / 0.22);
+
+  /* A fleet cell with nothing to report yet */
+  --cell-idle: oklch(0.845 0.03 180);
+
+  /* Motion durations. Easing curves live in theme.css as Tailwind ease-* tokens. */
+  --dur-instant: 90ms;
+  --dur-fast: 150ms;
+  --dur-base: 240ms;
+  --dur-slow: 420ms;
+  --dur-scene: 720ms;
+  --stagger: 60ms;
+}
+
+.dark {
+  color-scheme: dark;
+
+  --canvas: oklch(0.185 0.022 200);
+  --paper: oklch(0.215 0.03 196);
+  --surface: oklch(0.225 0.025 200);
+  --surface-raised: oklch(0.262 0.028 200);
+
+  --ink: oklch(0.95 0.012 98);
+  --ink-soft: oklch(0.82 0.016 150);
+  --ink-muted: oklch(0.7 0.02 190);
+  --ink-inverse: oklch(0.185 0.022 200);
+
+  --line: oklch(0.31 0.025 198);
+  --line-strong: oklch(0.42 0.03 198);
+
+  --mist: oklch(0.285 0.035 190);
+  --mist-soft: oklch(0.245 0.03 195);
+  --mist-deep: oklch(0.35 0.04 190);
+
+  --brand: oklch(0.846 0.172 93.5);
+  --brand-deep: oklch(0.9 0.15 96);
+  --brand-ink: oklch(0.22 0.04 196);
+  --blue: oklch(0.74 0.12 248);
+  --blue-deep: oklch(0.82 0.09 245);
+  --blue-soft: oklch(0.29 0.05 250);
+
+  --field-yellow: oklch(0.37 0.065 95);
+  --field-teal: oklch(0.34 0.05 185);
+  --field-blue: oklch(0.34 0.055 245);
+  --field-coral: oklch(0.36 0.065 40);
+  --field-ink: oklch(0.96 0.012 98);
+  --field-ink-soft: oklch(0.86 0.02 150);
+
+  --healthy-fg: oklch(0.82 0.14 152);
+  --healthy-solid: oklch(0.7 0.16 152);
+  --healthy-bg: oklch(0.275 0.045 152);
+  --healthy-line: oklch(0.39 0.07 152);
+
+  --attention-fg: oklch(0.84 0.125 72);
+  --attention-solid: oklch(0.76 0.15 65);
+  --attention-bg: oklch(0.285 0.045 65);
+  --attention-line: oklch(0.41 0.07 65);
+
+  --critical-fg: oklch(0.8 0.12 25);
+  --critical-solid: oklch(0.66 0.2 27);
+  --critical-bg: oklch(0.28 0.055 25);
+  --critical-line: oklch(0.41 0.09 25);
+
+  --running-fg: oklch(0.8 0.1 248);
+  --running-solid: oklch(0.68 0.14 250);
+  --running-bg: oklch(0.28 0.05 250);
+  --running-line: oklch(0.4 0.08 250);
+
+  --neutral-fg: oklch(0.82 0.016 150);
+  --neutral-solid: oklch(0.6 0.02 196);
+  --neutral-bg: oklch(0.26 0.02 200);
+  --neutral-line: oklch(0.42 0.03 198);
+
+  --destructive: oklch(0.62 0.2 27);
+  --destructive-deep: oklch(0.68 0.18 27);
+
+  --rail: oklch(0.155 0.02 200);
+  --rail-fg: oklch(0.95 0.012 98);
+  --rail-muted: oklch(0.72 0.025 190);
+  --rail-hover: oklch(0.22 0.026 200);
+  --rail-active: oklch(0.262 0.03 200);
+  --rail-line: oklch(0.26 0.025 198);
+
+  --series-1: oklch(0.72 0.13 248);
+  --series-2: oklch(0.74 0.11 185);
+  --series-3: oklch(0.846 0.172 93.5);
+  --series-4: oklch(0.72 0.15 40);
+  --series-5: oklch(0.72 0.13 300);
+
+  --shadow-raise: 0 1px 2px oklch(0 0 0 / 0.3), 0 6px 16px -4px oklch(0 0 0 / 0.4);
+  --shadow-float: 0 2px 6px oklch(0 0 0 / 0.35), 0 16px 40px -8px oklch(0 0 0 / 0.55);
+
+  --dot: oklch(0.95 0.012 98 / 0.18);
+
+  --cell-idle: oklch(0.37 0.035 192);
+}

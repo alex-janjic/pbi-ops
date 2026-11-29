@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!--
+    The only code in the product that can change Power BI. One class in the server reaches it,
+    and every request it sends passes its guard; see WRITES.md in this folder.
+  -->
+  <ItemGroup>
+    <ProjectReference Include="..\PbiOps.Core\PbiOps.Core.csproj" />
+    <ProjectReference Include="..\PbiOps.PowerBi\PbiOps.PowerBi.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <InternalsVisibleTo Include="PbiOps.Tests" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="Azure.Identity" />
+    <PackageReference Include="Microsoft.PowerBI.Api" />
+  </ItemGroup>
+</Project>

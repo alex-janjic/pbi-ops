@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Report a security problem
+    url: https://github.com/alex-janjic/pbi-ops/security/advisories/new
+    about: Privately, so it can be fixed before anyone else knows. See SECURITY.md.
+  - name: Read the documentation
+    url: https://pbiops.app/docs
+    about: Setting up, the screens, the command line, the host API and the MCP server.

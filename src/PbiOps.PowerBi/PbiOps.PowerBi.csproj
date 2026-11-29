@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+    <ProjectReference Include="..\PbiOps.Core\PbiOps.Core.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <InternalsVisibleTo Include="PbiOps.Tests" />
+    <!-- The write assembly takes its network from the one place that makes one. -->
+    <InternalsVisibleTo Include="PbiOps.Writes" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="Azure.Identity" />
+    <PackageReference Include="Microsoft.PowerBI.Api" />
+  </ItemGroup>
+</Project>

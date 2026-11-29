@@ -1,0 +1,23 @@
+{
+  "name": "pbi-ops",
+  "private": true,
+  "license": "Apache-2.0",
+  "version": "1.0.0",
+  "description": "The open-source control plane for Power BI at scale.",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "npm run dev --workspace @pbi-ops/web",
+    "dev:db": "docker compose up -d db",
+    "dev:server": "dotnet run --project apps/server",
+    "dev:site": "npm run dev --workspace @pbi-ops/site",
+    "build": "npm run build --workspaces --if-present",
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "test:server": "dotnet test --solution PbiOps.slnx",
+    "test:e2e": "npm run test:e2e --workspace @pbi-ops/web",
+    "generate:api": "dotnet build apps/server && npm run generate --workspace @pbi-ops/api-client",
+    "check:contrast": "node packages/ui/scripts/check-contrast.mjs"
+  }
+}

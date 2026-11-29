@@ -1,0 +1,30 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "types": [
+      "vite/client",
+      "node"
+    ],
+    "paths": {
+      "@/*": [
+        "./src/*"
+      ],
+      "@pbi-ops/ui": [
+        "../../packages/ui/src/index.ts"
+      ],
+      "@pbi-ops/ui/*": [
+        "../../packages/ui/src/*"
+      ],
+      "@pbi-ops/api-client": [
+        "../../packages/api-client/src/index.ts"
+      ]
+    }
+  },
+  "include": [
+    "src",
+    "e2e",
+    "screenshots",
+    "vite.config.ts",
+    "playwright.config.ts"
+  ]
+}

@@ -1,0 +1,244 @@
+/*
+ * Maps the tokens onto Tailwind v4 utilities and shadcn's semantic names.
+ * Components use these utilities; they never reference raw colour values.
+ */
+
+@custom-variant dark (&:is(.dark *));
+
+@theme {
+  --font-sans: "Schibsted Grotesk Variable", "Segoe UI Variable Text", "Segoe UI", system-ui, sans-serif;
+  --font-mono: "Cascadia Mono Variable", "Cascadia Mono", ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+
+  /* Shape: controls are square cells, containers are softly cornered, bubbles hold vignettes. */
+  --radius-xs: 2px;
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-xl: 24px;
+
+  /*
+   * Depth: Tailwind's stock shadow names map onto the system's two shadows, so
+   * shadcn components added later are flat at rest and float when they leave
+   * the page, without edits.
+   */
+  --shadow-2xs: 0 0 #0000;
+  --shadow-xs: 0 0 #0000;
+  --shadow-sm: var(--shadow-raise);
+  --shadow-md: var(--shadow-float);
+  --shadow-lg: var(--shadow-float);
+  --shadow-xl: var(--shadow-float);
+
+  /* Easing: everything decelerates into place. */
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-soft: cubic-bezier(0.25, 1, 0.5, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+
+  --animate-marquee: marquee var(--marquee-duration, 40s) linear infinite;
+  --animate-pulse-ring: pulse-ring 1.8s var(--ease-out) infinite;
+  --animate-shimmer: shimmer 1.6s linear infinite;
+  --animate-rise: rise var(--dur-slow) var(--ease-out) both;
+  --animate-pop: pop var(--dur-base) var(--ease-out) both;
+  --animate-spark: spark 700ms var(--ease-out) both;
+  --animate-march: march 900ms linear infinite;
+
+  @keyframes marquee {
+    to {
+      transform: translateX(calc(-50% - var(--marquee-gap, 1rem) / 2));
+    }
+  }
+  @keyframes pulse-ring {
+    0% {
+      box-shadow: 0 0 0 0 color-mix(in oklch, currentColor 55%, transparent);
+    }
+    70%,
+    100% {
+      box-shadow: 0 0 0 6px color-mix(in oklch, currentColor 0%, transparent);
+    }
+  }
+  @keyframes shimmer {
+    to {
+      background-position: -200% 0;
+    }
+  }
+  @keyframes rise {
+    from {
+      opacity: 0;
+      transform: translateY(12px);
+      filter: blur(4px);
+    }
+  }
+  @keyframes pop {
+    from {
+      opacity: 0;
+      transform: scale(0.96);
+    }
+  }
+  @keyframes spark {
+    0% {
+      opacity: 0;
+      transform: scale(0.4) rotate(-12deg);
+    }
+    45% {
+      opacity: 1;
+      transform: scale(1.15) rotate(4deg);
+    }
+    100% {
+      opacity: 1;
+      transform: scale(1) rotate(0);
+    }
+  }
+  @keyframes march {
+    to {
+      background-position: 8px 0;
+    }
+  }
+}
+
+@theme inline {
+  /* shadcn semantic names */
+  --color-background: var(--canvas);
+  --color-foreground: var(--ink);
+  --color-card: var(--surface);
+  --color-card-foreground: var(--ink);
+  --color-popover: var(--surface-raised);
+  --color-popover-foreground: var(--ink);
+  --color-primary: var(--ink);
+  --color-primary-foreground: var(--ink-inverse);
+  --color-secondary: var(--mist);
+  --color-secondary-foreground: var(--ink);
+  --color-muted: var(--mist-soft);
+  --color-muted-foreground: var(--ink-muted);
+  --color-accent: var(--mist);
+  --color-accent-foreground: var(--ink);
+  --color-destructive: var(--destructive);
+  --color-destructive-deep: var(--destructive-deep);
+  --color-border: var(--line);
+  --color-input: var(--line-strong);
+  --color-ring: var(--blue);
+  --color-chart-1: var(--series-1);
+  --color-chart-2: var(--series-2);
+  --color-chart-3: var(--series-3);
+  --color-chart-4: var(--series-4);
+  --color-chart-5: var(--series-5);
+  --color-sidebar: var(--rail);
+  --color-sidebar-foreground: var(--rail-fg);
+  --color-sidebar-primary: var(--brand);
+  --color-sidebar-primary-foreground: var(--brand-ink);
+  --color-sidebar-accent: var(--rail-active);
+  --color-sidebar-accent-foreground: var(--rail-fg);
+  --color-sidebar-border: var(--rail-line);
+  --color-sidebar-ring: var(--brand);
+
+  /* PBI-Ops names */
+  --color-canvas: var(--canvas);
+  --color-paper: var(--paper);
+  --color-surface: var(--surface);
+  --color-surface-raised: var(--surface-raised);
+  --color-ink: var(--ink);
+  --color-ink-soft: var(--ink-soft);
+  --color-ink-muted: var(--ink-muted);
+  --color-ink-inverse: var(--ink-inverse);
+  --color-line: var(--line);
+  --color-line-strong: var(--line-strong);
+  --color-mist: var(--mist);
+  --color-mist-soft: var(--mist-soft);
+  --color-mist-deep: var(--mist-deep);
+  --color-brand: var(--brand);
+  --color-brand-deep: var(--brand-deep);
+  --color-brand-ink: var(--brand-ink);
+  --color-blue: var(--blue);
+  --color-blue-deep: var(--blue-deep);
+  --color-blue-soft: var(--blue-soft);
+  --color-field-yellow: var(--field-yellow);
+  --color-field-teal: var(--field-teal);
+  --color-field-blue: var(--field-blue);
+  --color-field-coral: var(--field-coral);
+  --color-field-ink: var(--field-ink);
+  --color-field-ink-soft: var(--field-ink-soft);
+
+  --color-healthy-fg: var(--healthy-fg);
+  --color-healthy-solid: var(--healthy-solid);
+  --color-healthy-bg: var(--healthy-bg);
+  --color-healthy-line: var(--healthy-line);
+  --color-attention-fg: var(--attention-fg);
+  --color-attention-solid: var(--attention-solid);
+  --color-attention-bg: var(--attention-bg);
+  --color-attention-line: var(--attention-line);
+  --color-critical-fg: var(--critical-fg);
+  --color-critical-solid: var(--critical-solid);
+  --color-critical-bg: var(--critical-bg);
+  --color-critical-line: var(--critical-line);
+  --color-running-fg: var(--running-fg);
+  --color-running-solid: var(--running-solid);
+  --color-running-bg: var(--running-bg);
+  --color-running-line: var(--running-line);
+  --color-neutral-fg: var(--neutral-fg);
+  --color-neutral-solid: var(--neutral-solid);
+  --color-neutral-bg: var(--neutral-bg);
+  --color-neutral-line: var(--neutral-line);
+
+  --color-cell-idle: var(--cell-idle);
+
+  --color-rail: var(--rail);
+  --color-rail-fg: var(--rail-fg);
+  --color-rail-muted: var(--rail-muted);
+  --color-rail-hover: var(--rail-hover);
+  --color-rail-active: var(--rail-active);
+  --color-rail-line: var(--rail-line);
+
+  --shadow-raise: var(--shadow-raise);
+  --shadow-float: var(--shadow-float);
+}
+
+/*
+ * Type roles. They are `type-*`, not `text-*`, on purpose: class mergers (cn,
+ * tailwind-merge) read an unknown `text-*` as a colour and would drop the real
+ * text colour next to it. Display and headline are fluid for the landing page;
+ * the rest are fixed for the app.
+ */
+@utility type-display {
+  font-size: clamp(2.75rem, 1.55rem + 4.6vw, 4.5rem);
+  line-height: 1.08;
+  letter-spacing: -0.022em;
+  font-weight: 400;
+}
+@utility type-headline {
+  font-size: clamp(2rem, 1.45rem + 2.2vw, 3rem);
+  line-height: 1.14;
+  letter-spacing: -0.016em;
+  font-weight: 400;
+}
+@utility type-title {
+  font-size: 1.5rem;
+  line-height: 1.25;
+  letter-spacing: -0.012em;
+  font-weight: 600;
+}
+@utility type-subtitle {
+  font-size: 1.125rem;
+  line-height: 1.4;
+  letter-spacing: -0.006em;
+  font-weight: 600;
+}
+@utility type-lead {
+  font-size: 1.25rem;
+  line-height: 1.5;
+}
+@utility type-body {
+  font-size: 1rem;
+  line-height: 1.55;
+}
+@utility type-ui {
+  font-size: 0.875rem;
+  line-height: 1.45;
+}
+@utility type-caption {
+  font-size: 0.8125rem;
+  line-height: 1.4;
+}
+@utility type-label {
+  font-size: 0.75rem;
+  line-height: 1.3;
+  letter-spacing: 0.01em;
+  font-weight: 500;
+}

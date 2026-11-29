@@ -1,0 +1,19 @@
+<Solution>
+  <Folder Name="/apps/" />
+  <Folder Name="/apps/cli/">
+    <Project Path="apps/cli/PbiOps.Cli.csproj" />
+  </Folder>
+  <Folder Name="/apps/server/">
+    <Project Path="apps/server/PbiOps.Server.csproj" />
+  </Folder>
+  <Folder Name="/src/">
+    <Project Path="src/PbiOps.Core/PbiOps.Core.csproj" />
+    <Project Path="src/PbiOps.Data/PbiOps.Data.csproj" />
+    <Project Path="src/PbiOps.PowerBi/PbiOps.PowerBi.csproj" />
+    <Project Path="src/PbiOps.Simulator/PbiOps.Simulator.csproj" />
+    <Project Path="src/PbiOps.Writes/PbiOps.Writes.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/PbiOps.Tests/PbiOps.Tests.csproj" />
+  </Folder>
+</Solution>

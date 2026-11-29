@@ -1,0 +1,16 @@
+PBI-Ops is starting. It upgrades its database before it answers, so the first start can take a minute.
+
+{{- if .Values.ingress.enabled }}
+Open https://{{ .Values.ingress.host }}
+{{- else }}
+To open it from this machine:
+  kubectl port-forward --namespace {{ .Release.Namespace }} service/{{ include "pbi-ops.fullname" . }} 8080:{{ .Values.service.port }}
+and open http://localhost:8080
+{{- end }}
+
+{{- if not .Values.setupCode }}
+The setup code for the owner account is printed in the server's log:
+  kubectl logs --namespace {{ .Release.Namespace }} deployment/{{ include "pbi-ops.fullname" . }} | grep "Setup code"
+{{- end }}
+
+Health: /health/live and /health/ready.{{ if .Values.metrics.enabled }} Metrics: /metrics.{{ end }}

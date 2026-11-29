@@ -1,0 +1,17 @@
+/*
+ * @pbi-ops/ui stylesheet. Import after Tailwind in the consuming app:
+ *
+ *   @import "tailwindcss";
+ *   @import "@pbi-ops/ui/styles.css";
+ */
+
+@import "@fontsource-variable/schibsted-grotesk/wght.css";
+@import "@fontsource-variable/cascadia-mono/index.css";
+@import "tw-animate-css";
+
+@import "./tokens.css";
+@import "./theme.css";
+@import "./base.css";
+
+/* Let Tailwind see the classes used inside this package. */
+@source "../";

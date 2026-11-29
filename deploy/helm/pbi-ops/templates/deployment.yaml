@@ -1,0 +1,191 @@
+{{- if and (not .Values.database.existingSecret) (not .Values.database.connectionString) }}
+{{- fail "Set database.connectionString, or database.existingSecret naming a Secret that holds it." }}
+{{- end }}
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: {{ include "pbi-ops.fullname" . }}
+  labels:
+    {{- include "pbi-ops.labels" . | nindent 4 }}
+spec:
+  # One server per database: see "More than one server" in docs/operations.md. An upgrade stops the old server
+  # before the new one starts, so two never work on the same database at once.
+  replicas: 1
+  strategy:
+    type: Recreate
+  selector:
+    matchLabels:
+      {{- include "pbi-ops.selectorLabels" . | nindent 6 }}
+  template:
+    metadata:
+      labels:
+        {{- include "pbi-ops.selectorLabels" . | nindent 8 }}
+        {{- if .Values.powerBi.managedIdentity.enabled }}
+        azure.workload.identity/use: "true"
+        {{- end }}
+        {{- with .Values.podLabels }}
+        {{- toYaml . | nindent 8 }}
+        {{- end }}
+      annotations:
+        # A changed Secret this chart owns restarts the server, so it reads the new value.
+        checksum/secret: {{ include (print $.Template.BasePath "/secret.yaml") . | sha256sum }}
+        {{- with .Values.podAnnotations }}
+        {{- toYaml . | nindent 8 }}
+        {{- end }}
+    spec:
+      serviceAccountName: {{ include "pbi-ops.serviceAccountName" . }}
+      {{- with .Values.imagePullSecrets }}
+      imagePullSecrets:
+        {{- toYaml . | nindent 8 }}
+      {{- end }}
+      securityContext:
+        runAsNonRoot: true
+        runAsUser: 1654
+        runAsGroup: 1654
+        fsGroup: 1654
+        seccompProfile:
+          type: RuntimeDefault
+      containers:
+        - name: server
+          image: "{{ .Values.image.repository }}:{{ .Values.image.tag | default .Chart.AppVersion }}"
+          imagePullPolicy: {{ .Values.image.pullPolicy }}
+          ports:
+            - name: http
+              containerPort: 8080
+              protocol: TCP
+          env:
+            - name: ConnectionStrings__Fleet
+              valueFrom:
+                secretKeyRef:
+                  name: {{ include "pbi-ops.databaseSecret" . }}
+                  key: {{ include "pbi-ops.databaseSecretKey" . }}
+            # There is no Azure CLI in the container.
+            - name: PowerBi__AzureCli__Enabled
+              value: "false"
+            - name: Writes__Mode
+              value: {{ .Values.writesMode | quote }}
+            {{- with .Values.publicUrl }}
+            - name: PublicUrl
+              value: {{ . | quote }}
+            {{- end }}
+            {{- if .Values.setupCode }}
+            - name: Setup__Code
+              valueFrom:
+                secretKeyRef:
+                  name: {{ include "pbi-ops.fullname" . }}
+                  key: setup-code
+            {{- end }}
+            {{- if .Values.ingress.enabled }}
+            # HTTPS ends at the ingress; the server is told the request came in over HTTPS.
+            - name: ASPNETCORE_FORWARDEDHEADERS_ENABLED
+              value: "true"
+            {{- end }}
+            {{- if .Values.powerBi.managedIdentity.enabled }}
+            - name: PowerBi__ManagedIdentity__Enabled
+              value: "true"
+            {{- with .Values.powerBi.managedIdentity.clientId }}
+            - name: PowerBi__ManagedIdentity__ClientId
+              value: {{ . | quote }}
+            {{- end }}
+            {{- end }}
+            {{- with .Values.powerBi.servicePrincipal.existingSecret }}
+            - name: PowerBi__ServicePrincipal__TenantId
+              valueFrom: { secretKeyRef: { name: {{ . }}, key: tenant-id } }
+            - name: PowerBi__ServicePrincipal__ClientId
+              valueFrom: { secretKeyRef: { name: {{ . }}, key: client-id } }
+            - name: PowerBi__ServicePrincipal__ClientSecret
+              valueFrom: { secretKeyRef: { name: {{ . }}, key: client-secret } }
+            {{- end }}
+            {{- with .Values.email.smtp }}
+            {{- if .host }}
+            - name: Email__Smtp__Host
+              value: {{ .host | quote }}
+            - name: Email__Smtp__Port
+              value: {{ .port | quote }}
+            - name: Email__Smtp__Security
+              value: {{ .security | quote }}
+            - name: Email__Smtp__From
+              value: {{ .from | quote }}
+            {{- with .existingSecret }}
+            - name: Email__Smtp__Username
+              valueFrom: { secretKeyRef: { name: {{ . }}, key: username, optional: true } }
+            - name: Email__Smtp__Password
+              valueFrom: { secretKeyRef: { name: {{ . }}, key: password, optional: true } }
+            {{- end }}
+            {{- end }}
+            {{- end }}
+            {{- with .Values.oidc }}
+            {{- if .authority }}
+            - name: Auth__Oidc__Authority
+              value: {{ .authority | quote }}
+            - name: Auth__Oidc__ClientId
+              value: {{ .clientId | quote }}
+            {{- with .displayName }}
+            - name: Auth__Oidc__DisplayName
+              value: {{ . | quote }}
+            {{- end }}
+            {{- with .autoProvision }}
+            - name: Auth__Oidc__AutoProvision
+              value: {{ . | quote }}
+            {{- end }}
+            {{- with .existingSecret }}
+            - name: Auth__Oidc__ClientSecret
+              valueFrom: { secretKeyRef: { name: {{ . }}, key: client-secret } }
+            {{- end }}
+            {{- end }}
+            {{- end }}
+            - name: Metrics__Enabled
+              value: {{ .Values.metrics.enabled | quote }}
+            {{- if and .Values.metrics.enabled .Values.metrics.token.existingSecret }}
+            - name: Metrics__Token
+              valueFrom:
+                secretKeyRef:
+                  name: {{ .Values.metrics.token.existingSecret }}
+                  key: {{ .Values.metrics.token.key }}
+            {{- end }}
+            {{- with .Values.extraEnv }}
+            {{- toYaml . | nindent 12 }}
+            {{- end }}
+          # Started: the process answers. Upgrading the database happens before it does, so give that time.
+          startupProbe:
+            httpGet: { path: /health/live, port: http }
+            periodSeconds: 5
+            failureThreshold: 60
+          livenessProbe:
+            httpGet: { path: /health/live, port: http }
+            periodSeconds: 20
+            timeoutSeconds: 5
+            failureThreshold: 3
+          # Ready: the database answers and is up to date. Not ready takes traffic away without a restart.
+          readinessProbe:
+            httpGet: { path: /health/ready, port: http }
+            periodSeconds: 10
+            timeoutSeconds: 5
+            failureThreshold: 3
+          securityContext:
+            allowPrivilegeEscalation: false
+            readOnlyRootFilesystem: true
+            capabilities:
+              drop: ["ALL"]
+          volumeMounts:
+            - name: tmp
+              mountPath: /tmp
+          {{- with .Values.resources }}
+          resources:
+            {{- toYaml . | nindent 12 }}
+          {{- end }}
+      volumes:
+        - name: tmp
+          emptyDir: {}
+      {{- with .Values.nodeSelector }}
+      nodeSelector:
+        {{- toYaml . | nindent 8 }}
+      {{- end }}
+      {{- with .Values.tolerations }}
+      tolerations:
+        {{- toYaml . | nindent 8 }}
+      {{- end }}
+      {{- with .Values.affinity }}
+      affinity:
+        {{- toYaml . | nindent 8 }}
+      {{- end }}

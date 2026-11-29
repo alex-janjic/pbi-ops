@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="PBI-Ops: the open-source control plane for Power BI at scale." />
+    <meta name="theme-color" content="#012d2e" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <title>PBI-Ops</title>
+    <script>
+      // Before first paint: ?theme=dark|light wins, then the stored choice, then the OS preference.
+      (function () {
+        try {
+          var params = new URLSearchParams(location.search);
+          // ?motion=off settles every entrance, for screenshots and visual-regression captures.
+          if (params.get("motion") === "off") document.documentElement.dataset.motion = "off";
+          var asked = params.get("theme");
+          var stored = asked === "dark" || asked === "light" ? asked : localStorage.getItem("pbi-ops-theme");
+          var dark = stored ? stored === "dark" : matchMedia("(prefers-color-scheme: dark)").matches;
+          if (dark) document.documentElement.classList.add("dark");
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

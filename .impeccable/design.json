@@ -1,0 +1,1299 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-20T23:38:50.484Z",
+  "title": "Design System: PBI-Ops",
+  "extensions": {
+    "colorMeta": {
+      "canvas": {
+        "role": "neutral",
+        "displayName": "Canvas",
+        "canonical": "oklch(0.985 0.006 98)",
+        "dark": "oklch(0.185 0.022 200)",
+        "tonalRamp": [
+          "oklch(0.15 0.011 98)",
+          "oklch(0.27 0.016 98)",
+          "oklch(0.39 0.02 98)",
+          "oklch(0.51 0.02 98)",
+          "oklch(0.63 0.02 98)",
+          "oklch(0.75 0.017 98)",
+          "oklch(0.87 0.011 98)",
+          "oklch(0.95 0.006 98)"
+        ]
+      },
+      "paper": {
+        "role": "neutral",
+        "displayName": "Paper",
+        "canonical": "oklch(0.972 0.02 98)",
+        "dark": "oklch(0.215 0.03 196)",
+        "tonalRamp": [
+          "oklch(0.15 0.011 98)",
+          "oklch(0.27 0.016 98)",
+          "oklch(0.39 0.02 98)",
+          "oklch(0.51 0.02 98)",
+          "oklch(0.63 0.02 98)",
+          "oklch(0.75 0.017 98)",
+          "oklch(0.87 0.011 98)",
+          "oklch(0.95 0.006 98)"
+        ]
+      },
+      "surface": {
+        "role": "neutral",
+        "displayName": "Surface",
+        "canonical": "oklch(0.998 0.003 98)",
+        "dark": "oklch(0.225 0.025 200)",
+        "tonalRamp": [
+          "oklch(0.15 0.011 98)",
+          "oklch(0.27 0.016 98)",
+          "oklch(0.39 0.02 98)",
+          "oklch(0.51 0.02 98)",
+          "oklch(0.63 0.02 98)",
+          "oklch(0.75 0.017 98)",
+          "oklch(0.87 0.011 98)",
+          "oklch(0.95 0.006 98)"
+        ]
+      },
+      "surface-raised": {
+        "role": "neutral",
+        "displayName": "Raised Surface",
+        "canonical": "oklch(1 0 0)",
+        "dark": "oklch(0.262 0.028 200)",
+        "tonalRamp": [
+          "oklch(0.15 0.011 0)",
+          "oklch(0.27 0.016 0)",
+          "oklch(0.39 0.02 0)",
+          "oklch(0.51 0.02 0)",
+          "oklch(0.63 0.02 0)",
+          "oklch(0.75 0.017 0)",
+          "oklch(0.87 0.011 0)",
+          "oklch(0.95 0.006 0)"
+        ]
+      },
+      "ink": {
+        "role": "primary",
+        "displayName": "Fabric Ink",
+        "canonical": "oklch(0.27 0.045 196)",
+        "dark": "oklch(0.95 0.012 98)",
+        "tonalRamp": [
+          "oklch(0.15 0.025 196)",
+          "oklch(0.27 0.036 196)",
+          "oklch(0.39 0.045 196)",
+          "oklch(0.51 0.045 196)",
+          "oklch(0.63 0.045 196)",
+          "oklch(0.75 0.038 196)",
+          "oklch(0.87 0.025 196)",
+          "oklch(0.95 0.013 196)"
+        ]
+      },
+      "ink-soft": {
+        "role": "primary",
+        "displayName": "Soft Ink",
+        "canonical": "oklch(0.42 0.035 196)",
+        "dark": "oklch(0.82 0.016 150)",
+        "tonalRamp": [
+          "oklch(0.15 0.019 196)",
+          "oklch(0.27 0.028 196)",
+          "oklch(0.39 0.035 196)",
+          "oklch(0.51 0.035 196)",
+          "oklch(0.63 0.035 196)",
+          "oklch(0.75 0.03 196)",
+          "oklch(0.87 0.019 196)",
+          "oklch(0.95 0.011 196)"
+        ]
+      },
+      "ink-muted": {
+        "role": "primary",
+        "displayName": "Muted Ink",
+        "canonical": "oklch(0.52 0.025 196)",
+        "dark": "oklch(0.7 0.02 190)",
+        "tonalRamp": [
+          "oklch(0.15 0.014 196)",
+          "oklch(0.27 0.02 196)",
+          "oklch(0.39 0.025 196)",
+          "oklch(0.51 0.025 196)",
+          "oklch(0.63 0.025 196)",
+          "oklch(0.75 0.021 196)",
+          "oklch(0.87 0.014 196)",
+          "oklch(0.95 0.007 196)"
+        ]
+      },
+      "ink-inverse": {
+        "role": "primary",
+        "displayName": "Inverse Ink",
+        "canonical": "oklch(0.972 0.02 98)",
+        "dark": "oklch(0.185 0.022 200)",
+        "tonalRamp": [
+          "oklch(0.15 0.011 98)",
+          "oklch(0.27 0.016 98)",
+          "oklch(0.39 0.02 98)",
+          "oklch(0.51 0.02 98)",
+          "oklch(0.63 0.02 98)",
+          "oklch(0.75 0.017 98)",
+          "oklch(0.87 0.011 98)",
+          "oklch(0.95 0.006 98)"
+        ]
+      },
+      "line": {
+        "role": "neutral",
+        "displayName": "Line",
+        "canonical": "oklch(0.905 0.012 170)",
+        "dark": "oklch(0.31 0.025 198)",
+        "tonalRamp": [
+          "oklch(0.15 0.011 170)",
+          "oklch(0.27 0.016 170)",
+          "oklch(0.39 0.02 170)",
+          "oklch(0.51 0.02 170)",
+          "oklch(0.63 0.02 170)",
+          "oklch(0.75 0.017 170)",
+          "oklch(0.87 0.011 170)",
+          "oklch(0.95 0.006 170)"
+        ]
+      },
+      "line-strong": {
+        "role": "neutral",
+        "displayName": "Strong Line",
+        "canonical": "oklch(0.8 0.02 185)",
+        "dark": "oklch(0.42 0.03 198)",
+        "tonalRamp": [
+          "oklch(0.15 0.011 185)",
+          "oklch(0.27 0.016 185)",
+          "oklch(0.39 0.02 185)",
+          "oklch(0.51 0.02 185)",
+          "oklch(0.63 0.02 185)",
+          "oklch(0.75 0.017 185)",
+          "oklch(0.87 0.011 185)",
+          "oklch(0.95 0.006 185)"
+        ]
+      },
+      "mist": {
+        "role": "neutral",
+        "displayName": "Mist",
+        "canonical": "oklch(0.928 0.024 178)",
+        "dark": "oklch(0.285 0.035 190)",
+        "tonalRamp": [
+          "oklch(0.15 0.013 178)",
+          "oklch(0.27 0.019 178)",
+          "oklch(0.39 0.024 178)",
+          "oklch(0.51 0.024 178)",
+          "oklch(0.63 0.024 178)",
+          "oklch(0.75 0.02 178)",
+          "oklch(0.87 0.013 178)",
+          "oklch(0.95 0.007 178)"
+        ]
+      },
+      "mist-soft": {
+        "role": "neutral",
+        "displayName": "Soft Mist",
+        "canonical": "oklch(0.96 0.014 178)",
+        "dark": "oklch(0.245 0.03 195)",
+        "tonalRamp": [
+          "oklch(0.15 0.011 178)",
+          "oklch(0.27 0.016 178)",
+          "oklch(0.39 0.02 178)",
+          "oklch(0.51 0.02 178)",
+          "oklch(0.63 0.02 178)",
+          "oklch(0.75 0.017 178)",
+          "oklch(0.87 0.011 178)",
+          "oklch(0.95 0.006 178)"
+        ]
+      },
+      "mist-deep": {
+        "role": "neutral",
+        "displayName": "Deep Mist",
+        "canonical": "oklch(0.865 0.034 178)",
+        "dark": "oklch(0.35 0.04 190)",
+        "tonalRamp": [
+          "oklch(0.15 0.019 178)",
+          "oklch(0.27 0.027 178)",
+          "oklch(0.39 0.034 178)",
+          "oklch(0.51 0.034 178)",
+          "oklch(0.63 0.034 178)",
+          "oklch(0.75 0.029 178)",
+          "oklch(0.87 0.019 178)",
+          "oklch(0.95 0.01 178)"
+        ]
+      },
+      "brand": {
+        "role": "secondary",
+        "displayName": "Signal Yellow",
+        "canonical": "oklch(0.846 0.172 93.5)",
+        "dark": "oklch(0.846 0.172 93.5)",
+        "tonalRamp": [
+          "oklch(0.15 0.095 93.5)",
+          "oklch(0.27 0.138 93.5)",
+          "oklch(0.39 0.172 93.5)",
+          "oklch(0.51 0.172 93.5)",
+          "oklch(0.63 0.172 93.5)",
+          "oklch(0.75 0.146 93.5)",
+          "oklch(0.87 0.095 93.5)",
+          "oklch(0.95 0.052 93.5)"
+        ]
+      },
+      "brand-deep": {
+        "role": "secondary",
+        "displayName": "Deep Signal Yellow",
+        "canonical": "oklch(0.76 0.158 88)",
+        "dark": "oklch(0.9 0.15 96)",
+        "tonalRamp": [
+          "oklch(0.15 0.087 88)",
+          "oklch(0.27 0.126 88)",
+          "oklch(0.39 0.158 88)",
+          "oklch(0.51 0.158 88)",
+          "oklch(0.63 0.158 88)",
+          "oklch(0.75 0.134 88)",
+          "oklch(0.87 0.087 88)",
+          "oklch(0.95 0.047 88)"
+        ]
+      },
+      "brand-ink": {
+        "role": "secondary",
+        "displayName": "Ink on Yellow",
+        "canonical": "oklch(0.27 0.045 196)",
+        "dark": "oklch(0.22 0.04 196)",
+        "tonalRamp": [
+          "oklch(0.15 0.025 196)",
+          "oklch(0.27 0.036 196)",
+          "oklch(0.39 0.045 196)",
+          "oklch(0.51 0.045 196)",
+          "oklch(0.63 0.045 196)",
+          "oklch(0.75 0.038 196)",
+          "oklch(0.87 0.025 196)",
+          "oklch(0.95 0.013 196)"
+        ]
+      },
+      "blue": {
+        "role": "tertiary",
+        "displayName": "Fleet Blue",
+        "canonical": "oklch(0.53 0.15 250)",
+        "dark": "oklch(0.74 0.12 248)",
+        "tonalRamp": [
+          "oklch(0.15 0.083 250)",
+          "oklch(0.27 0.12 250)",
+          "oklch(0.39 0.15 250)",
+          "oklch(0.51 0.15 250)",
+          "oklch(0.63 0.15 250)",
+          "oklch(0.75 0.128 250)",
+          "oklch(0.87 0.083 250)",
+          "oklch(0.95 0.045 250)"
+        ]
+      },
+      "blue-deep": {
+        "role": "tertiary",
+        "displayName": "Deep Fleet Blue",
+        "canonical": "oklch(0.45 0.15 252)",
+        "dark": "oklch(0.82 0.09 245)",
+        "tonalRamp": [
+          "oklch(0.15 0.083 252)",
+          "oklch(0.27 0.12 252)",
+          "oklch(0.39 0.15 252)",
+          "oklch(0.51 0.15 252)",
+          "oklch(0.63 0.15 252)",
+          "oklch(0.75 0.128 252)",
+          "oklch(0.87 0.083 252)",
+          "oklch(0.95 0.045 252)"
+        ]
+      },
+      "blue-soft": {
+        "role": "tertiary",
+        "displayName": "Soft Fleet Blue",
+        "canonical": "oklch(0.95 0.03 245)",
+        "dark": "oklch(0.29 0.05 250)",
+        "tonalRamp": [
+          "oklch(0.15 0.017 245)",
+          "oklch(0.27 0.024 245)",
+          "oklch(0.39 0.03 245)",
+          "oklch(0.51 0.03 245)",
+          "oklch(0.63 0.03 245)",
+          "oklch(0.75 0.025 245)",
+          "oklch(0.87 0.017 245)",
+          "oklch(0.95 0.009 245)"
+        ]
+      },
+      "field-yellow": {
+        "role": "field",
+        "displayName": "Deploy Field",
+        "canonical": "oklch(0.94 0.075 97)",
+        "dark": "oklch(0.37 0.065 95)",
+        "tonalRamp": [
+          "oklch(0.15 0.041 97)",
+          "oklch(0.27 0.06 97)",
+          "oklch(0.39 0.075 97)",
+          "oklch(0.51 0.075 97)",
+          "oklch(0.63 0.075 97)",
+          "oklch(0.75 0.064 97)",
+          "oklch(0.87 0.041 97)",
+          "oklch(0.95 0.022 97)"
+        ]
+      },
+      "field-teal": {
+        "role": "field",
+        "displayName": "Monitor Field",
+        "canonical": "oklch(0.92 0.045 182)",
+        "dark": "oklch(0.34 0.05 185)",
+        "tonalRamp": [
+          "oklch(0.15 0.025 182)",
+          "oklch(0.27 0.036 182)",
+          "oklch(0.39 0.045 182)",
+          "oklch(0.51 0.045 182)",
+          "oklch(0.63 0.045 182)",
+          "oklch(0.75 0.038 182)",
+          "oklch(0.87 0.025 182)",
+          "oklch(0.95 0.013 182)"
+        ]
+      },
+      "field-blue": {
+        "role": "field",
+        "displayName": "Observe Field",
+        "canonical": "oklch(0.915 0.045 240)",
+        "dark": "oklch(0.34 0.055 245)",
+        "tonalRamp": [
+          "oklch(0.15 0.025 240)",
+          "oklch(0.27 0.036 240)",
+          "oklch(0.39 0.045 240)",
+          "oklch(0.51 0.045 240)",
+          "oklch(0.63 0.045 240)",
+          "oklch(0.75 0.038 240)",
+          "oklch(0.87 0.025 240)",
+          "oklch(0.95 0.013 240)"
+        ]
+      },
+      "field-coral": {
+        "role": "field",
+        "displayName": "Repair Field",
+        "canonical": "oklch(0.905 0.055 42)",
+        "dark": "oklch(0.36 0.065 40)",
+        "tonalRamp": [
+          "oklch(0.15 0.03 42)",
+          "oklch(0.27 0.044 42)",
+          "oklch(0.39 0.055 42)",
+          "oklch(0.51 0.055 42)",
+          "oklch(0.63 0.055 42)",
+          "oklch(0.75 0.047 42)",
+          "oklch(0.87 0.03 42)",
+          "oklch(0.95 0.017 42)"
+        ]
+      },
+      "field-ink": {
+        "role": "field",
+        "displayName": "Field Ink",
+        "canonical": "oklch(0.27 0.045 196)",
+        "dark": "oklch(0.96 0.012 98)",
+        "tonalRamp": [
+          "oklch(0.15 0.025 196)",
+          "oklch(0.27 0.036 196)",
+          "oklch(0.39 0.045 196)",
+          "oklch(0.51 0.045 196)",
+          "oklch(0.63 0.045 196)",
+          "oklch(0.75 0.038 196)",
+          "oklch(0.87 0.025 196)",
+          "oklch(0.95 0.013 196)"
+        ]
+      },
+      "field-ink-soft": {
+        "role": "field",
+        "displayName": "Soft Field Ink",
+        "canonical": "oklch(0.4 0.04 196)",
+        "dark": "oklch(0.86 0.02 150)",
+        "tonalRamp": [
+          "oklch(0.15 0.022 196)",
+          "oklch(0.27 0.032 196)",
+          "oklch(0.39 0.04 196)",
+          "oklch(0.51 0.04 196)",
+          "oklch(0.63 0.04 196)",
+          "oklch(0.75 0.034 196)",
+          "oklch(0.87 0.022 196)",
+          "oklch(0.95 0.012 196)"
+        ]
+      },
+      "healthy-fg": {
+        "role": "status",
+        "displayName": "Healthy Green Text",
+        "canonical": "oklch(0.43 0.115 152)",
+        "dark": "oklch(0.82 0.14 152)",
+        "tonalRamp": [
+          "oklch(0.15 0.063 152)",
+          "oklch(0.27 0.092 152)",
+          "oklch(0.39 0.115 152)",
+          "oklch(0.51 0.115 152)",
+          "oklch(0.63 0.115 152)",
+          "oklch(0.75 0.098 152)",
+          "oklch(0.87 0.063 152)",
+          "oklch(0.95 0.035 152)"
+        ]
+      },
+      "healthy-solid": {
+        "role": "status",
+        "displayName": "Healthy Green Solid",
+        "canonical": "oklch(0.6 0.15 152)",
+        "dark": "oklch(0.7 0.16 152)",
+        "tonalRamp": [
+          "oklch(0.15 0.083 152)",
+          "oklch(0.27 0.12 152)",
+          "oklch(0.39 0.15 152)",
+          "oklch(0.51 0.15 152)",
+          "oklch(0.63 0.15 152)",
+          "oklch(0.75 0.128 152)",
+          "oklch(0.87 0.083 152)",
+          "oklch(0.95 0.045 152)"
+        ]
+      },
+      "healthy-bg": {
+        "role": "status",
+        "displayName": "Healthy Green Tint",
+        "canonical": "oklch(0.957 0.04 152)",
+        "dark": "oklch(0.275 0.045 152)",
+        "tonalRamp": [
+          "oklch(0.15 0.022 152)",
+          "oklch(0.27 0.032 152)",
+          "oklch(0.39 0.04 152)",
+          "oklch(0.51 0.04 152)",
+          "oklch(0.63 0.04 152)",
+          "oklch(0.75 0.034 152)",
+          "oklch(0.87 0.022 152)",
+          "oklch(0.95 0.012 152)"
+        ]
+      },
+      "healthy-line": {
+        "role": "status",
+        "displayName": "Healthy Green Line",
+        "canonical": "oklch(0.86 0.07 152)",
+        "dark": "oklch(0.39 0.07 152)",
+        "tonalRamp": [
+          "oklch(0.15 0.039 152)",
+          "oklch(0.27 0.056 152)",
+          "oklch(0.39 0.07 152)",
+          "oklch(0.51 0.07 152)",
+          "oklch(0.63 0.07 152)",
+          "oklch(0.75 0.06 152)",
+          "oklch(0.87 0.039 152)",
+          "oklch(0.95 0.021 152)"
+        ]
+      },
+      "attention-fg": {
+        "role": "status",
+        "displayName": "Attention Orange Text",
+        "canonical": "oklch(0.46 0.115 58)",
+        "dark": "oklch(0.84 0.125 72)",
+        "tonalRamp": [
+          "oklch(0.15 0.063 58)",
+          "oklch(0.27 0.092 58)",
+          "oklch(0.39 0.115 58)",
+          "oklch(0.51 0.115 58)",
+          "oklch(0.63 0.115 58)",
+          "oklch(0.75 0.098 58)",
+          "oklch(0.87 0.063 58)",
+          "oklch(0.95 0.035 58)"
+        ]
+      },
+      "attention-solid": {
+        "role": "status",
+        "displayName": "Attention Orange Solid",
+        "canonical": "oklch(0.66 0.16 56)",
+        "dark": "oklch(0.76 0.15 65)",
+        "tonalRamp": [
+          "oklch(0.15 0.088 56)",
+          "oklch(0.27 0.128 56)",
+          "oklch(0.39 0.16 56)",
+          "oklch(0.51 0.16 56)",
+          "oklch(0.63 0.16 56)",
+          "oklch(0.75 0.136 56)",
+          "oklch(0.87 0.088 56)",
+          "oklch(0.95 0.048 56)"
+        ]
+      },
+      "attention-bg": {
+        "role": "status",
+        "displayName": "Attention Orange Tint",
+        "canonical": "oklch(0.957 0.045 75)",
+        "dark": "oklch(0.285 0.045 65)",
+        "tonalRamp": [
+          "oklch(0.15 0.025 75)",
+          "oklch(0.27 0.036 75)",
+          "oklch(0.39 0.045 75)",
+          "oklch(0.51 0.045 75)",
+          "oklch(0.63 0.045 75)",
+          "oklch(0.75 0.038 75)",
+          "oklch(0.87 0.025 75)",
+          "oklch(0.95 0.013 75)"
+        ]
+      },
+      "attention-line": {
+        "role": "status",
+        "displayName": "Attention Orange Line",
+        "canonical": "oklch(0.86 0.08 68)",
+        "dark": "oklch(0.41 0.07 65)",
+        "tonalRamp": [
+          "oklch(0.15 0.044 68)",
+          "oklch(0.27 0.064 68)",
+          "oklch(0.39 0.08 68)",
+          "oklch(0.51 0.08 68)",
+          "oklch(0.63 0.08 68)",
+          "oklch(0.75 0.068 68)",
+          "oklch(0.87 0.044 68)",
+          "oklch(0.95 0.024 68)"
+        ]
+      },
+      "critical-fg": {
+        "role": "status",
+        "displayName": "Critical Red Text",
+        "canonical": "oklch(0.47 0.18 27)",
+        "dark": "oklch(0.8 0.12 25)",
+        "tonalRamp": [
+          "oklch(0.15 0.099 27)",
+          "oklch(0.27 0.144 27)",
+          "oklch(0.39 0.18 27)",
+          "oklch(0.51 0.18 27)",
+          "oklch(0.63 0.18 27)",
+          "oklch(0.75 0.153 27)",
+          "oklch(0.87 0.099 27)",
+          "oklch(0.95 0.054 27)"
+        ]
+      },
+      "critical-solid": {
+        "role": "status",
+        "displayName": "Critical Red Solid",
+        "canonical": "oklch(0.58 0.21 27)",
+        "dark": "oklch(0.66 0.2 27)",
+        "tonalRamp": [
+          "oklch(0.15 0.116 27)",
+          "oklch(0.27 0.168 27)",
+          "oklch(0.39 0.21 27)",
+          "oklch(0.51 0.21 27)",
+          "oklch(0.63 0.21 27)",
+          "oklch(0.75 0.178 27)",
+          "oklch(0.87 0.116 27)",
+          "oklch(0.95 0.063 27)"
+        ]
+      },
+      "critical-bg": {
+        "role": "status",
+        "displayName": "Critical Red Tint",
+        "canonical": "oklch(0.957 0.03 25)",
+        "dark": "oklch(0.28 0.055 25)",
+        "tonalRamp": [
+          "oklch(0.15 0.017 25)",
+          "oklch(0.27 0.024 25)",
+          "oklch(0.39 0.03 25)",
+          "oklch(0.51 0.03 25)",
+          "oklch(0.63 0.03 25)",
+          "oklch(0.75 0.025 25)",
+          "oklch(0.87 0.017 25)",
+          "oklch(0.95 0.009 25)"
+        ]
+      },
+      "critical-line": {
+        "role": "status",
+        "displayName": "Critical Red Line",
+        "canonical": "oklch(0.87 0.06 25)",
+        "dark": "oklch(0.41 0.09 25)",
+        "tonalRamp": [
+          "oklch(0.15 0.033 25)",
+          "oklch(0.27 0.048 25)",
+          "oklch(0.39 0.06 25)",
+          "oklch(0.51 0.06 25)",
+          "oklch(0.63 0.06 25)",
+          "oklch(0.75 0.051 25)",
+          "oklch(0.87 0.033 25)",
+          "oklch(0.95 0.018 25)"
+        ]
+      },
+      "running-fg": {
+        "role": "status",
+        "displayName": "Running Blue Text",
+        "canonical": "oklch(0.45 0.15 252)",
+        "dark": "oklch(0.8 0.1 248)",
+        "tonalRamp": [
+          "oklch(0.15 0.083 252)",
+          "oklch(0.27 0.12 252)",
+          "oklch(0.39 0.15 252)",
+          "oklch(0.51 0.15 252)",
+          "oklch(0.63 0.15 252)",
+          "oklch(0.75 0.128 252)",
+          "oklch(0.87 0.083 252)",
+          "oklch(0.95 0.045 252)"
+        ]
+      },
+      "running-solid": {
+        "role": "status",
+        "displayName": "Running Blue Solid",
+        "canonical": "oklch(0.58 0.16 250)",
+        "dark": "oklch(0.68 0.14 250)",
+        "tonalRamp": [
+          "oklch(0.15 0.088 250)",
+          "oklch(0.27 0.128 250)",
+          "oklch(0.39 0.16 250)",
+          "oklch(0.51 0.16 250)",
+          "oklch(0.63 0.16 250)",
+          "oklch(0.75 0.136 250)",
+          "oklch(0.87 0.088 250)",
+          "oklch(0.95 0.048 250)"
+        ]
+      },
+      "running-bg": {
+        "role": "status",
+        "displayName": "Running Blue Tint",
+        "canonical": "oklch(0.95 0.03 245)",
+        "dark": "oklch(0.28 0.05 250)",
+        "tonalRamp": [
+          "oklch(0.15 0.017 245)",
+          "oklch(0.27 0.024 245)",
+          "oklch(0.39 0.03 245)",
+          "oklch(0.51 0.03 245)",
+          "oklch(0.63 0.03 245)",
+          "oklch(0.75 0.025 245)",
+          "oklch(0.87 0.017 245)",
+          "oklch(0.95 0.009 245)"
+        ]
+      },
+      "running-line": {
+        "role": "status",
+        "displayName": "Running Blue Line",
+        "canonical": "oklch(0.86 0.06 245)",
+        "dark": "oklch(0.4 0.08 250)",
+        "tonalRamp": [
+          "oklch(0.15 0.033 245)",
+          "oklch(0.27 0.048 245)",
+          "oklch(0.39 0.06 245)",
+          "oklch(0.51 0.06 245)",
+          "oklch(0.63 0.06 245)",
+          "oklch(0.75 0.051 245)",
+          "oklch(0.87 0.033 245)",
+          "oklch(0.95 0.018 245)"
+        ]
+      },
+      "neutral-fg": {
+        "role": "status",
+        "displayName": "Neutral Text",
+        "canonical": "oklch(0.42 0.035 196)",
+        "dark": "oklch(0.82 0.016 150)",
+        "tonalRamp": [
+          "oklch(0.15 0.019 196)",
+          "oklch(0.27 0.028 196)",
+          "oklch(0.39 0.035 196)",
+          "oklch(0.51 0.035 196)",
+          "oklch(0.63 0.035 196)",
+          "oklch(0.75 0.03 196)",
+          "oklch(0.87 0.019 196)",
+          "oklch(0.95 0.011 196)"
+        ]
+      },
+      "neutral-solid": {
+        "role": "status",
+        "displayName": "Neutral Solid",
+        "canonical": "oklch(0.64 0.02 196)",
+        "dark": "oklch(0.6 0.02 196)",
+        "tonalRamp": [
+          "oklch(0.15 0.011 196)",
+          "oklch(0.27 0.016 196)",
+          "oklch(0.39 0.02 196)",
+          "oklch(0.51 0.02 196)",
+          "oklch(0.63 0.02 196)",
+          "oklch(0.75 0.017 196)",
+          "oklch(0.87 0.011 196)",
+          "oklch(0.95 0.006 196)"
+        ]
+      },
+      "neutral-bg": {
+        "role": "status",
+        "displayName": "Neutral Tint",
+        "canonical": "oklch(0.955 0.008 180)",
+        "dark": "oklch(0.26 0.02 200)",
+        "tonalRamp": [
+          "oklch(0.15 0.011 180)",
+          "oklch(0.27 0.016 180)",
+          "oklch(0.39 0.02 180)",
+          "oklch(0.51 0.02 180)",
+          "oklch(0.63 0.02 180)",
+          "oklch(0.75 0.017 180)",
+          "oklch(0.87 0.011 180)",
+          "oklch(0.95 0.006 180)"
+        ]
+      },
+      "neutral-line": {
+        "role": "status",
+        "displayName": "Neutral Line",
+        "canonical": "oklch(0.8 0.02 185)",
+        "dark": "oklch(0.42 0.03 198)",
+        "tonalRamp": [
+          "oklch(0.15 0.011 185)",
+          "oklch(0.27 0.016 185)",
+          "oklch(0.39 0.02 185)",
+          "oklch(0.51 0.02 185)",
+          "oklch(0.63 0.02 185)",
+          "oklch(0.75 0.017 185)",
+          "oklch(0.87 0.011 185)",
+          "oklch(0.95 0.006 185)"
+        ]
+      },
+      "destructive": {
+        "role": "status",
+        "displayName": "Destructive Red",
+        "canonical": "oklch(0.53 0.2 27)",
+        "dark": "oklch(0.62 0.2 27)",
+        "tonalRamp": [
+          "oklch(0.15 0.11 27)",
+          "oklch(0.27 0.16 27)",
+          "oklch(0.39 0.2 27)",
+          "oklch(0.51 0.2 27)",
+          "oklch(0.63 0.2 27)",
+          "oklch(0.75 0.17 27)",
+          "oklch(0.87 0.11 27)",
+          "oklch(0.95 0.06 27)"
+        ]
+      },
+      "destructive-deep": {
+        "role": "status",
+        "displayName": "Deep Destructive Red",
+        "canonical": "oklch(0.46 0.19 27)",
+        "dark": "oklch(0.68 0.18 27)",
+        "tonalRamp": [
+          "oklch(0.15 0.105 27)",
+          "oklch(0.27 0.152 27)",
+          "oklch(0.39 0.19 27)",
+          "oklch(0.51 0.19 27)",
+          "oklch(0.63 0.19 27)",
+          "oklch(0.75 0.162 27)",
+          "oklch(0.87 0.105 27)",
+          "oklch(0.95 0.057 27)"
+        ]
+      },
+      "rail": {
+        "role": "primary",
+        "displayName": "Rail",
+        "canonical": "oklch(0.27 0.045 196)",
+        "dark": "oklch(0.155 0.02 200)",
+        "tonalRamp": [
+          "oklch(0.15 0.025 196)",
+          "oklch(0.27 0.036 196)",
+          "oklch(0.39 0.045 196)",
+          "oklch(0.51 0.045 196)",
+          "oklch(0.63 0.045 196)",
+          "oklch(0.75 0.038 196)",
+          "oklch(0.87 0.025 196)",
+          "oklch(0.95 0.013 196)"
+        ]
+      },
+      "rail-fg": {
+        "role": "primary",
+        "displayName": "Rail Text",
+        "canonical": "oklch(0.955 0.014 98)",
+        "dark": "oklch(0.95 0.012 98)",
+        "tonalRamp": [
+          "oklch(0.15 0.011 98)",
+          "oklch(0.27 0.016 98)",
+          "oklch(0.39 0.02 98)",
+          "oklch(0.51 0.02 98)",
+          "oklch(0.63 0.02 98)",
+          "oklch(0.75 0.017 98)",
+          "oklch(0.87 0.011 98)",
+          "oklch(0.95 0.006 98)"
+        ]
+      },
+      "rail-muted": {
+        "role": "primary",
+        "displayName": "Muted Rail Text",
+        "canonical": "oklch(0.79 0.03 185)",
+        "dark": "oklch(0.72 0.025 190)",
+        "tonalRamp": [
+          "oklch(0.15 0.017 185)",
+          "oklch(0.27 0.024 185)",
+          "oklch(0.39 0.03 185)",
+          "oklch(0.51 0.03 185)",
+          "oklch(0.63 0.03 185)",
+          "oklch(0.75 0.025 185)",
+          "oklch(0.87 0.017 185)",
+          "oklch(0.95 0.009 185)"
+        ]
+      },
+      "rail-hover": {
+        "role": "primary",
+        "displayName": "Rail Hover",
+        "canonical": "oklch(0.33 0.05 196)",
+        "dark": "oklch(0.22 0.026 200)",
+        "tonalRamp": [
+          "oklch(0.15 0.028 196)",
+          "oklch(0.27 0.04 196)",
+          "oklch(0.39 0.05 196)",
+          "oklch(0.51 0.05 196)",
+          "oklch(0.63 0.05 196)",
+          "oklch(0.75 0.043 196)",
+          "oklch(0.87 0.028 196)",
+          "oklch(0.95 0.015 196)"
+        ]
+      },
+      "rail-active": {
+        "role": "primary",
+        "displayName": "Rail Active",
+        "canonical": "oklch(0.37 0.055 196)",
+        "dark": "oklch(0.262 0.03 200)",
+        "tonalRamp": [
+          "oklch(0.15 0.03 196)",
+          "oklch(0.27 0.044 196)",
+          "oklch(0.39 0.055 196)",
+          "oklch(0.51 0.055 196)",
+          "oklch(0.63 0.055 196)",
+          "oklch(0.75 0.047 196)",
+          "oklch(0.87 0.03 196)",
+          "oklch(0.95 0.017 196)"
+        ]
+      },
+      "rail-line": {
+        "role": "primary",
+        "displayName": "Rail Line",
+        "canonical": "oklch(0.36 0.045 196)",
+        "dark": "oklch(0.26 0.025 198)",
+        "tonalRamp": [
+          "oklch(0.15 0.025 196)",
+          "oklch(0.27 0.036 196)",
+          "oklch(0.39 0.045 196)",
+          "oklch(0.51 0.045 196)",
+          "oklch(0.63 0.045 196)",
+          "oklch(0.75 0.038 196)",
+          "oklch(0.87 0.025 196)",
+          "oklch(0.95 0.013 196)"
+        ]
+      },
+      "series-1": {
+        "role": "data",
+        "displayName": "Series 1",
+        "canonical": "oklch(0.53 0.15 250)",
+        "dark": "oklch(0.72 0.13 248)",
+        "tonalRamp": [
+          "oklch(0.15 0.083 250)",
+          "oklch(0.27 0.12 250)",
+          "oklch(0.39 0.15 250)",
+          "oklch(0.51 0.15 250)",
+          "oklch(0.63 0.15 250)",
+          "oklch(0.75 0.128 250)",
+          "oklch(0.87 0.083 250)",
+          "oklch(0.95 0.045 250)"
+        ]
+      },
+      "series-2": {
+        "role": "data",
+        "displayName": "Series 2",
+        "canonical": "oklch(0.62 0.11 185)",
+        "dark": "oklch(0.74 0.11 185)",
+        "tonalRamp": [
+          "oklch(0.15 0.061 185)",
+          "oklch(0.27 0.088 185)",
+          "oklch(0.39 0.11 185)",
+          "oklch(0.51 0.11 185)",
+          "oklch(0.63 0.11 185)",
+          "oklch(0.75 0.093 185)",
+          "oklch(0.87 0.061 185)",
+          "oklch(0.95 0.033 185)"
+        ]
+      },
+      "series-3": {
+        "role": "data",
+        "displayName": "Series 3",
+        "canonical": "oklch(0.76 0.158 88)",
+        "dark": "oklch(0.846 0.172 93.5)",
+        "tonalRamp": [
+          "oklch(0.15 0.087 88)",
+          "oklch(0.27 0.126 88)",
+          "oklch(0.39 0.158 88)",
+          "oklch(0.51 0.158 88)",
+          "oklch(0.63 0.158 88)",
+          "oklch(0.75 0.134 88)",
+          "oklch(0.87 0.087 88)",
+          "oklch(0.95 0.047 88)"
+        ]
+      },
+      "series-4": {
+        "role": "data",
+        "displayName": "Series 4",
+        "canonical": "oklch(0.63 0.16 40)",
+        "dark": "oklch(0.72 0.15 40)",
+        "tonalRamp": [
+          "oklch(0.15 0.088 40)",
+          "oklch(0.27 0.128 40)",
+          "oklch(0.39 0.16 40)",
+          "oklch(0.51 0.16 40)",
+          "oklch(0.63 0.16 40)",
+          "oklch(0.75 0.136 40)",
+          "oklch(0.87 0.088 40)",
+          "oklch(0.95 0.048 40)"
+        ]
+      },
+      "series-5": {
+        "role": "data",
+        "displayName": "Series 5",
+        "canonical": "oklch(0.55 0.14 300)",
+        "dark": "oklch(0.72 0.13 300)",
+        "tonalRamp": [
+          "oklch(0.15 0.077 300)",
+          "oklch(0.27 0.112 300)",
+          "oklch(0.39 0.14 300)",
+          "oklch(0.51 0.14 300)",
+          "oklch(0.63 0.14 300)",
+          "oklch(0.75 0.119 300)",
+          "oklch(0.87 0.077 300)",
+          "oklch(0.95 0.042 300)"
+        ]
+      },
+      "cell-idle": {
+        "role": "neutral",
+        "displayName": "Idle Cell",
+        "canonical": "oklch(0.845 0.03 180)",
+        "dark": "oklch(0.37 0.035 192)",
+        "tonalRamp": [
+          "oklch(0.15 0.017 180)",
+          "oklch(0.27 0.024 180)",
+          "oklch(0.39 0.03 180)",
+          "oklch(0.51 0.03 180)",
+          "oklch(0.63 0.03 180)",
+          "oklch(0.75 0.025 180)",
+          "oklch(0.87 0.017 180)",
+          "oklch(0.95 0.009 180)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "The page's one largest statement: landing hero, scrubbed statement, closing call. Regular weight, fluid 44px to 72px."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Section headings. Regular weight with a semibold second line, fluid 32px to 48px."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Card and panel headings on the landing page, page titles in the app."
+      },
+      "subtitle": {
+        "displayName": "Subtitle",
+        "purpose": "Block headings, card titles, ruled-cell headings."
+      },
+      "lead": {
+        "displayName": "Lead",
+        "purpose": "The paragraph under a headline."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Landing page prose."
+      },
+      "ui": {
+        "displayName": "UI",
+        "purpose": "The default inside the app: table cells, form fields, menus, buttons."
+      },
+      "caption": {
+        "displayName": "Caption",
+        "purpose": "Table headers, metadata, helper text."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Tags, badges, the smallest button. Sentence case."
+      },
+      "data": {
+        "displayName": "Data",
+        "purpose": "Cascadia Mono for IDs, hashes, versions and counts, with tabular numerals and contextual alternates off."
+      }
+    },
+    "shadows": [
+      {
+        "name": "raise",
+        "value": "0 1px 2px oklch(0.27 0.045 196 / 0.06), 0 6px 16px -4px oklch(0.27 0.045 196 / 0.1)",
+        "dark": "0 1px 2px oklch(0 0 0 / 0.3), 0 6px 16px -4px oklch(0 0 0 / 0.4)",
+        "purpose": "A sheet or card inside a vignette; a row being dragged."
+      },
+      {
+        "name": "float",
+        "value": "0 2px 6px oklch(0.27 0.045 196 / 0.08), 0 16px 40px -8px oklch(0.27 0.045 196 / 0.2)",
+        "dark": "0 2px 6px oklch(0 0 0 / 0.35), 0 16px 40px -8px oklch(0 0 0 / 0.55)",
+        "purpose": "Menus, select lists, dialogs, toasts, the terminal panel."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-out",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Entrances and anything answering a click."
+      },
+      {
+        "name": "ease-soft",
+        "value": "cubic-bezier(0.25, 1, 0.5, 1)",
+        "purpose": "Small hovers and colour shifts."
+      },
+      {
+        "name": "ease-in-out",
+        "value": "cubic-bezier(0.65, 0, 0.35, 1)",
+        "purpose": "Things that travel and stay on screen: a field changing colour."
+      },
+      {
+        "name": "dur-instant",
+        "value": "90ms",
+        "purpose": "Row hover."
+      },
+      {
+        "name": "dur-fast",
+        "value": "150ms",
+        "purpose": "Buttons, inputs, tabs."
+      },
+      {
+        "name": "dur-base",
+        "value": "240ms",
+        "purpose": "Cells, popovers, small reveals."
+      },
+      {
+        "name": "dur-slow",
+        "value": "420ms",
+        "purpose": "Progress, panels."
+      },
+      {
+        "name": "dur-scene",
+        "value": "720ms",
+        "purpose": "Entrances, field changes."
+      },
+      {
+        "name": "stagger",
+        "value": "60ms",
+        "purpose": "Delay between sibling entrances."
+      },
+      {
+        "name": "reveal",
+        "value": "opacity 0.28 to 1, translateY 16px to 0, blur 5px to 0, 720ms ease-out, once",
+        "purpose": "The scroll entrance. Starts dimmed, never invisible."
+      },
+      {
+        "name": "rise",
+        "value": "opacity 0 to 1, translateY 12px to 0, blur 4px to 0, 420ms ease-out",
+        "purpose": "CSS entrance on load for the first viewport and for swapped content; never waits on an observer."
+      },
+      {
+        "name": "pop",
+        "value": "opacity 0 to 1, scale 0.96 to 1, 240ms ease-out",
+        "purpose": "A confirmation icon appearing, such as the copied check."
+      },
+      {
+        "name": "spark",
+        "value": "scale 0.4 to 1.15 to 1 with a 12 degree turn, 700ms ease-out",
+        "purpose": "The moment something completes."
+      },
+      {
+        "name": "pulse-ring",
+        "value": "box-shadow ring 0 to 6px fading out, 1.8s ease-out, infinite",
+        "purpose": "One thing in flight: the running dot."
+      },
+      {
+        "name": "march",
+        "value": "background-position 0 to 8px, 900ms linear, infinite",
+        "purpose": "A wave in flight: marching stripes."
+      },
+      {
+        "name": "shimmer",
+        "value": "background-position to -200%, 1.6s linear, infinite",
+        "purpose": "Skeleton loading."
+      },
+      {
+        "name": "marquee",
+        "value": "translateX to -50%, 40s to 60s linear, infinite, paused on hover and focus",
+        "purpose": "The slow continuous band."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "sm",
+        "value": "640px"
+      },
+      {
+        "name": "md",
+        "value": "768px"
+      },
+      {
+        "name": "lg",
+        "value": "1024px"
+      },
+      {
+        "name": "xl",
+        "value": "1280px"
+      },
+      {
+        "name": "@md (Wave Track container)",
+        "value": "28rem"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "The main action in a view: a filled ink cell. Square, flat, 36px high.",
+      "html": "<button class=\"ds-btn-primary\">Run wave</button>",
+      "css": ".ds-btn-primary { display: inline-flex; align-items: center; justify-content: center; gap: 8px; height: 36px; padding: 0 16px; border: 0; border-radius: 0; font-family: var(--font-sans, \"Schibsted Grotesk Variable\", \"Segoe UI\", system-ui, sans-serif); font-size: 0.875rem; line-height: 1.45; font-weight: 500; white-space: nowrap; cursor: pointer; transition: background-color 150ms cubic-bezier(0.16, 1, 0.3, 1), color 150ms cubic-bezier(0.16, 1, 0.3, 1), border-color 150ms cubic-bezier(0.16, 1, 0.3, 1), transform 150ms cubic-bezier(0.16, 1, 0.3, 1); } .ds-btn-primary:active { transform: translateY(1px); } .ds-btn-primary:focus-visible { outline: 2px solid var(--blue); outline-offset: 2px; } .ds-btn-primary { background: var(--ink); color: var(--ink-inverse); } .ds-btn-primary:hover { background: var(--ink-soft); }"
+    },
+    {
+      "name": "Outline Button",
+      "kind": "button",
+      "refersTo": "button-outline",
+      "description": "The second action beside a primary. A 1px ink border that inverts to an ink fill on hover. Shown at the large size (48px) used on the landing page.",
+      "html": "<button class=\"ds-btn-outline\">See the quick start <svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14\"/><path d=\"m12 5 7 7-7 7\"/></svg></button>",
+      "css": ".ds-btn-outline { display: inline-flex; align-items: center; justify-content: center; gap: 8px; height: 36px; padding: 0 16px; border: 0; border-radius: 0; font-family: var(--font-sans, \"Schibsted Grotesk Variable\", \"Segoe UI\", system-ui, sans-serif); font-size: 0.875rem; line-height: 1.45; font-weight: 500; white-space: nowrap; cursor: pointer; transition: background-color 150ms cubic-bezier(0.16, 1, 0.3, 1), color 150ms cubic-bezier(0.16, 1, 0.3, 1), border-color 150ms cubic-bezier(0.16, 1, 0.3, 1), transform 150ms cubic-bezier(0.16, 1, 0.3, 1); } .ds-btn-outline:active { transform: translateY(1px); } .ds-btn-outline:focus-visible { outline: 2px solid var(--blue); outline-offset: 2px; } .ds-btn-outline { height: 48px; padding: 0 28px; font-size: 1rem; line-height: 1.55; border: 1px solid var(--ink); background: transparent; color: var(--ink); } .ds-btn-outline:hover { background: var(--ink); color: var(--ink-inverse); }"
+    },
+    {
+      "name": "Brand Button",
+      "kind": "button",
+      "refersTo": "button-brand",
+      "description": "Signal yellow, reserved for the one celebratory or landing call per view.",
+      "html": "<button class=\"ds-btn-brand\">Star on GitHub</button>",
+      "css": ".ds-btn-brand { display: inline-flex; align-items: center; justify-content: center; gap: 8px; height: 36px; padding: 0 16px; border: 0; border-radius: 0; font-family: var(--font-sans, \"Schibsted Grotesk Variable\", \"Segoe UI\", system-ui, sans-serif); font-size: 0.875rem; line-height: 1.45; font-weight: 500; white-space: nowrap; cursor: pointer; transition: background-color 150ms cubic-bezier(0.16, 1, 0.3, 1), color 150ms cubic-bezier(0.16, 1, 0.3, 1), border-color 150ms cubic-bezier(0.16, 1, 0.3, 1), transform 150ms cubic-bezier(0.16, 1, 0.3, 1); } .ds-btn-brand:active { transform: translateY(1px); } .ds-btn-brand:focus-visible { outline: 2px solid var(--blue); outline-offset: 2px; } .ds-btn-brand { background: var(--brand); color: var(--brand-ink); } .ds-btn-brand:hover { background: var(--brand-deep); }"
+    },
+    {
+      "name": "Input",
+      "kind": "input",
+      "refersTo": "input",
+      "description": "Square text field on surface with a strong hairline. Focus turns the border blue with a flush 2px outline.",
+      "html": "<input class=\"ds-input\" type=\"text\" placeholder=\"Search 500 customers\" aria-label=\"Search customers\" />",
+      "css": ".ds-input { height: 36px; width: 280px; padding: 0 12px; border: 1px solid var(--line-strong); border-radius: 0; background: var(--surface); color: var(--ink); font-family: var(--font-sans, \"Schibsted Grotesk Variable\", \"Segoe UI\", system-ui, sans-serif); font-size: 0.875rem; line-height: 1.45; caret-color: var(--blue); transition: border-color 150ms cubic-bezier(0.16, 1, 0.3, 1); } .ds-input::placeholder { color: var(--ink-muted); } .ds-input:hover { border-color: var(--ink-muted); } .ds-input:focus-visible { border-color: var(--blue); outline: 2px solid var(--blue); outline-offset: 0; } .ds-input:disabled { background: var(--mist-soft); opacity: 0.6; }"
+    },
+    {
+      "name": "Status Badge",
+      "kind": "chip",
+      "refersTo": "status-badge-healthy",
+      "description": "The one way to show state: tone, icon and label together. Running pulses; unknown is dashed.",
+      "html": "<div class=\"ds-status-row\"><span class=\"ds-status ds-status-healthy\"><svg width=\"14\" height=\"14\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"12\" r=\"10\"/><path d=\"m9 12 2 2 4-4\"/></svg>Healthy</span><span class=\"ds-status ds-status-running\"><span class=\"ds-status-pulse\"></span>Running</span><span class=\"ds-status ds-status-attention\"><svg width=\"14\" height=\"14\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3\"/><path d=\"M12 9v4\"/><path d=\"M12 17h.01\"/></svg>Warning</span><span class=\"ds-status ds-status-critical\"><svg width=\"14\" height=\"14\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m15 9-6 6\"/><path d=\"M2.586 16.726A2 2 0 0 1 2 15.312V8.688a2 2 0 0 1 .586-1.414l4.688-4.688A2 2 0 0 1 8.688 2h6.624a2 2 0 0 1 1.414.586l4.688 4.688A2 2 0 0 1 22 8.688v6.624a2 2 0 0 1-.586 1.414l-4.688 4.688a2 2 0 0 1-1.414.586H8.688a2 2 0 0 1-1.414-.586z\"/><path d=\"m9 9 6 6\"/></svg>Failed</span><span class=\"ds-status ds-status-neutral ds-status-unknown\"><svg width=\"14\" height=\"14\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"12\" r=\"10\"/><path d=\"M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3\"/><path d=\"M12 17h.01\"/></svg>Unknown</span></div>",
+      "css": ".ds-status-row { display: flex; flex-wrap: wrap; gap: 6px; } .ds-status { display: inline-flex; align-items: center; gap: 6px; height: 24px; padding: 0 8px; border: 1px solid; border-radius: 4px; font-family: var(--font-sans, \"Schibsted Grotesk Variable\", \"Segoe UI\", system-ui, sans-serif); font-size: 0.8125rem; line-height: 1.4; font-weight: 500; white-space: nowrap; } .ds-status-healthy { border-color: var(--healthy-line); background: var(--healthy-bg); color: var(--healthy-fg); } .ds-status-running { border-color: var(--running-line); background: var(--running-bg); color: var(--running-fg); } .ds-status-attention { border-color: var(--attention-line); background: var(--attention-bg); color: var(--attention-fg); } .ds-status-critical { border-color: var(--critical-line); background: var(--critical-bg); color: var(--critical-fg); } .ds-status-neutral { border-color: var(--neutral-line); background: var(--neutral-bg); color: var(--neutral-fg); } .ds-status-unknown { border-style: dashed; } .ds-status-pulse { width: 8px; height: 8px; margin: 0 3px; border-radius: 9999px; background: var(--running-solid); color: var(--running-solid); animation: ds-status-ring 1.8s cubic-bezier(0.16, 1, 0.3, 1) infinite; } @keyframes ds-status-ring { 0% { box-shadow: 0 0 0 0 color-mix(in oklch, currentColor 55%, transparent); } 70%, 100% { box-shadow: 0 0 0 6px color-mix(in oklch, currentColor 0%, transparent); } } @media (prefers-reduced-motion: reduce) { .ds-status-pulse { animation: none; } }"
+    },
+    {
+      "name": "Cells Tabs",
+      "kind": "nav",
+      "refersTo": "tabs-cells",
+      "description": "A segmented row of square cells for switching a view's scope. The active cell is filled ink.",
+      "html": "<div class=\"ds-tabs\" role=\"tablist\" aria-label=\"Scope\"><button class=\"ds-tab\" role=\"tab\" aria-selected=\"true\">Fleet</button><button class=\"ds-tab\" role=\"tab\" aria-selected=\"false\">Rollouts</button><button class=\"ds-tab\" role=\"tab\" aria-selected=\"false\">Drift</button></div>",
+      "css": ".ds-tabs { display: inline-flex; align-items: stretch; height: 36px; padding: 2px; border: 1px solid var(--line-strong); background: var(--surface); } .ds-tab { display: inline-flex; align-items: center; padding: 0 12px; border: 0; border-radius: 0; background: transparent; color: var(--ink-soft); font-family: var(--font-sans, \"Schibsted Grotesk Variable\", \"Segoe UI\", system-ui, sans-serif); font-size: 0.875rem; line-height: 1.45; font-weight: 500; white-space: nowrap; cursor: pointer; transition: color 150ms cubic-bezier(0.16, 1, 0.3, 1), background-color 150ms cubic-bezier(0.16, 1, 0.3, 1); } .ds-tab:hover { color: var(--ink); } .ds-tab[aria-selected=\"true\"] { background: var(--ink); color: var(--ink-inverse); } .ds-tab:focus-visible { outline: 2px solid var(--blue); outline-offset: 2px; }"
+    },
+    {
+      "name": "Card",
+      "kind": "card",
+      "refersTo": "card",
+      "description": "A flat, softly cornered container. A hairline does the separating; there is no shadow.",
+      "html": "<div class=\"ds-card\"><div class=\"ds-card-title\">Rollout waves</div><div class=\"ds-card-desc\">standard-reporting <code>1.2.0</code> to 500 customers</div><span class=\"ds-card-tag\">Deploy</span></div>",
+      "css": ".ds-card { display: flex; flex-direction: column; align-items: flex-start; gap: 4px; width: 320px; padding: 20px; border: 1px solid var(--line); border-radius: 8px; background: var(--surface); color: var(--ink); font-family: var(--font-sans, \"Schibsted Grotesk Variable\", \"Segoe UI\", system-ui, sans-serif); } .ds-card-title { font-size: 1.125rem; line-height: 1.4; letter-spacing: -0.006em; font-weight: 600; } .ds-card-desc { font-size: 0.875rem; line-height: 1.45; color: var(--ink-muted); } .ds-card-desc code { font-family: var(--font-mono, \"Cascadia Mono Variable\", \"Cascadia Mono\", ui-monospace, Menlo, Consolas, monospace); font-size: 0.8125rem; } .ds-card-tag { display: inline-flex; align-items: center; height: 22px; margin-top: 12px; padding: 0 6px; border-radius: 4px; background: var(--field-yellow); color: var(--field-ink); font-size: 0.75rem; line-height: 1.3; letter-spacing: 0.01em; font-weight: 500; }"
+    },
+    {
+      "name": "ID Chip",
+      "kind": "chip",
+      "refersTo": "id-chip",
+      "description": "A mono identifier with a copy button, for workspace IDs, hashes and correlation IDs.",
+      "html": "<span class=\"ds-id\"><code>ws_8f3c2a71</code><button type=\"button\" class=\"ds-id-copy\" aria-label=\"Copy workspace ID\"><svg width=\"12\" height=\"12\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect width=\"14\" height=\"14\" x=\"8\" y=\"8\" rx=\"2\" ry=\"2\"/><path d=\"M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2\"/></svg></button></span>",
+      "css": ".ds-id { display: inline-flex; align-items: center; height: 24px; border: 1px solid var(--line); background: var(--mist-soft); color: var(--ink-soft); } .ds-id code { padding: 0 6px; font-family: var(--font-mono, \"Cascadia Mono Variable\", \"Cascadia Mono\", ui-monospace, Menlo, Consolas, monospace); font-size: 0.8125rem; line-height: 1.4; font-variant-numeric: tabular-nums; font-feature-settings: \"calt\" 0; } .ds-id-copy { display: grid; place-items: center; width: 24px; height: 24px; padding: 0; border: 0; border-left: 1px solid var(--line); border-radius: 0; background: transparent; color: var(--ink-muted); cursor: pointer; transition: background-color 150ms, color 150ms; } .ds-id-copy:hover { background: var(--mist); color: var(--ink); } .ds-id-copy:focus-visible { outline: 2px solid var(--blue); outline-offset: 2px; }"
+    },
+    {
+      "name": "Fleet Grid",
+      "kind": "custom",
+      "refersTo": "fleet-cell",
+      "description": "One cell per customer, each state drawn with its own shape: solid, pulsing, half, hollow, hatched, faint. The yellow cell is the moving front of a rollout.",
+      "html": "<div class=\"ds-fleet\"><div class=\"ds-fleet-grid\" role=\"group\" aria-label=\"Sample fleet, 96 customers\"><button type=\"button\" class=\"ds-fleet-cell ds-fleet-healthy\" aria-label=\"Customer 1: healthy\"></button><button type=\"button\" class=\"ds-fleet-cell ds-fleet-healthy\" aria-label=\"Customer 2: healthy\"></button><button type=\"button\" class=\"ds-fleet-cell ds-fleet-healthy\" aria-label=\"Customer 3: healthy\"></button><button type=\"button\" class=\"ds-fleet-cell ds-fleet-healthy\" aria-label=\"Customer 4: healthy\"></button><button type=\"button\" class=\"ds-fleet-cell ds-fleet-healthy\" aria-label=\"Customer 5: healthy\"></button><button type=\"button\" class=\"ds-fleet-cell ds-fleet-healthy\" aria-label=\"Customer 6: healthy\"></button><button type=\"button\" class=\"ds-fleet-cell ds-fleet-healthy\" aria-label=\"Customer 7: healthy\"></button><button type=\"button\" class=\"ds-fleet-cell ds-fleet-failed\" aria-label=\"Customer 8: failed\"></button><button type=\"button\" class=\"ds-fleet-cell ds-fleet-healthy\" aria-label=\"Customer 9: healthy\"></button><button type=\"button\" class=\"ds-fleet-cell ds-fleet-healthy\" aria-label=\"Customer 10: healthy\"></button><button type=\"button\" class=\"ds-fleet-cell ds-fleet-healthy\" aria-label=\"Customer 11: healthy\"></button><button type=\"button\" class=\"ds-fleet-cell ds-fleet-healthy\" aria-label=\"Customer 12: healthy\"></button><button type=\"button\" class=\"ds-fleet-cell ds-fleet-skipped\" aria-label=\"Customer 13: skipped\"></button><button type=\"button\" class=\"ds-fleet-cell ds-fleet-healthy\" aria-label=\"Customer 14: healthy\"></button><button type=\"button\" class=\"ds-fleet-cell ds-fleet-healthy\" aria-label=\"Customer 15: healthy\"></button><button type=\"button\" class=\"ds-fleet-cell ds-fleet-healthy\" aria-label=\"Customer 16: healthy\"></button><button type=\"button\" class=\"ds-fleet-cell ds-fleet-healthy\" aria-label=\"Customer 17: healthy\"></button><button type=\"button\" class=\"ds-fleet-cell ds-fleet-healthy\" aria-label=\"Customer 18: healthy\"></button><button type=\"button\" class=\"ds-fleet-cell ds-fleet-healthy\" aria-label=\"Customer 19: healthy\"></button><button type=\"button\" class=\"ds-fleet-cell ds-fleet-warning\" aria-label=\"Customer 20: warning\"></button><button type=\"button\" class=\"ds-fleet-cell ds-fleet-healthy\" aria-label=\"Customer 21: healthy\"></button><button type=\"button\" class=\"ds-fleet-cell ds-fleet-healthy\" aria-label=\"Customer 22: healthy\"></button><button type=\"button\" class=\"ds-fleet-cell ds-fleet-healthy\" aria-label=\"Customer 23: healthy\"></button><button type=\"button\" class=\"ds-fleet-cell ds-fleet-healthy\" aria-label=\"Customer 24: healthy\"></button><button type=\"button\" class=\"ds-fleet-cell ds-fleet-healthy\" aria-label=\"Customer 25: healthy\"></button><button type=\"button\" class=\"ds-fleet-cell ds-fleet-healthy\" aria-label=\"Customer 26: healthy\"></button><button type=\"button\" class=\"ds-fleet-cell ds-fleet-unknown\" aria-label=\"Customer 27: unknown\"></button><button type=\"button\" class=\"ds-fleet-cell ds-fleet-healthy\" aria-label=\"Customer 28: healthy\"></button><button type=\"button\" class=\"ds-fleet-cell ds-fleet-healthy\" aria-label=\"Customer 29: healthy\"></button><button type=\"button\" class=\"ds-fleet-cell ds-fleet-healthy\" aria-label=\"Customer 30: healthy\"></button><button type=\"button\" class=\"ds-fleet-cell ds-fleet-failed\" aria-label=\"Customer 31: failed\"></button><button type=\"button\" class=\"ds-fleet-cell ds-fleet-healthy\" aria-label=\"Customer 32: healthy\"></button><button type=\"button\" class=\"ds-fleet-cell ds-fleet-healthy\" aria-label=\"Customer 33: healthy\"></button><button type=\"button\" class=\"ds-fleet-cell ds-fleet-healthy\" aria-label=\"Customer 34: healthy\"></button><button type=\"button\" class=\"ds-fleet-cell ds-fleet-healthy\" aria-label=\"Customer 35: healthy\"></button><button type=\"button\" class=\"ds-fleet-cell ds-fleet-healthy\" aria-label=\"Customer 36: healthy\"></button><button type=\"button\" class=\"ds-fleet-cell ds-fleet-healthy\" aria-label=\"Customer 37: healthy\"></button><button type=\"button\" class=\"ds-fleet-cell ds-fleet-healthy\" aria-label=\"Customer 38: healthy\"></button><button type=\"button\" class=\"ds-fleet-cell ds-fleet-paused\" aria-label=\"Customer 39: paused\"></button><button type=\"button\" class=\"ds-fleet-cell ds-fleet-healthy\" aria-label=\"Customer 40: healthy\"></button><button type=\"button\" class=\"ds-fleet-cell ds-fleet-healthy\" aria-label=\"Customer 41: healthy\"></button><button type=\"button\" class=\"ds-fleet-cell ds-fleet-healthy\" aria-label=\"Customer 42: healthy\"></button><button type=\"button\" class=\"ds-fleet-cell ds-fleet-healthy\" aria-label=\"Customer 43: healthy\"></button><button type=\"button\" class=\"ds-fleet-cell ds-fleet-healthy\" aria-label=\"Customer 44: healthy\"></button><button type=\"button\" class=\"ds-fleet-cell ds-fleet-running\" aria-label=\"Customer 45: running\"></button><button type=\"button\" class=\"ds-fleet-cell ds-fleet-running\" aria-label=\"Customer 46: running\"></button><button type=\"button\" class=\"ds-fleet-cell ds-fleet-running\" aria-label=\"Customer 47: running\"></button><button type=\"button\" class=\"ds-fleet-cell ds-fleet-running\" aria-label=\"Customer 48: running\"></button><button type=\"button\" class=\"ds-fleet-cell ds-fleet-running\" aria-label=\"Customer 49: running\"></button><button type=\"button\" class=\"ds-fleet-cell ds-fleet-running\" aria-label=\"Customer 50: running\"></button><button type=\"button\" class=\"ds-fleet-cell ds-fleet-running\" aria-label=\"Customer 51: running\"></button><button type=\"button\" class=\"ds-fleet-cell ds-fleet-running\" aria-label=\"Customer 52: running\"></button><button type=\"button\" class=\"ds-fleet-cell ds-fleet-front\" aria-label=\"Customer 53: pending\"></button><button type=\"button\" class=\"ds-fleet-cell ds-fleet-pending\" aria-label=\"Customer 54: pending\"></button><button type=\"button\" class=\"ds-fleet-cell ds-fleet-pending\" aria-label=\"Customer 55: pending\"></button><button type=\"button\" class=\"ds-fleet-cell ds-fleet-pending\" aria-label=\"Customer 56: pending\"></button><button type=\"button\" class=\"ds-fleet-cell ds-fleet-pending\" aria-label=\"Customer 57: pending\"></button><button type=\"button\" class=\"ds-fleet-cell ds-fleet-pending\" aria-label=\"Customer 58: pending\"></button><button type=\"button\" class=\"ds-fleet-cell ds-fleet-pending\" aria-label=\"Customer 59: pending\"></button><button type=\"button\" class=\"ds-fleet-cell ds-fleet-pending\" aria-label=\"Customer 60: pending\"></button><button type=\"button\" class=\"ds-fleet-cell ds-fleet-pending\" aria-label=\"Customer 61: pending\"></button><button type=\"button\" class=\"ds-fleet-cell ds-fleet-pending\" aria-label=\"Customer 62: pending\"></button><button type=\"button\" class=\"ds-fleet-cell ds-fleet-pending\" aria-label=\"Customer 63: pending\"></button><button type=\"button\" class=\"ds-fleet-cell ds-fleet-skipped\" aria-label=\"Customer 64: skipped\"></button><button type=\"button\" class=\"ds-fleet-cell ds-fleet-pending\" aria-label=\"Customer 65: pending\"></button><button type=\"button\" class=\"ds-fleet-cell ds-fleet-pending\" aria-label=\"Customer 66: pending\"></button><button type=\"button\" class=\"ds-fleet-cell ds-fleet-pending\" aria-label=\"Customer 67: pending\"></button><button type=\"button\" class=\"ds-fleet-cell ds-fleet-pending\" aria-label=\"Customer 68: pending\"></button><button type=\"button\" class=\"ds-fleet-cell ds-fleet-pending\" aria-label=\"Customer 69: pending\"></button><button type=\"button\" class=\"ds-fleet-cell ds-fleet-pending\" aria-label=\"Customer 70: pending\"></button><button type=\"button\" class=\"ds-fleet-cell ds-fleet-pending\" aria-label=\"Customer 71: pending\"></button><button type=\"button\" class=\"ds-fleet-cell ds-fleet-unknown\" aria-label=\"Customer 72: unknown\"></button><button type=\"button\" class=\"ds-fleet-cell ds-fleet-pending\" aria-label=\"Customer 73: pending\"></button><button type=\"button\" class=\"ds-fleet-cell ds-fleet-pending\" aria-label=\"Customer 74: pending\"></button><button type=\"button\" class=\"ds-fleet-cell ds-fleet-pending\" aria-label=\"Customer 75: pending\"></button><button type=\"button\" class=\"ds-fleet-cell ds-fleet-pending\" aria-label=\"Customer 76: pending\"></button><button type=\"button\" class=\"ds-fleet-cell ds-fleet-pending\" aria-label=\"Customer 77: pending\"></button><button type=\"button\" class=\"ds-fleet-cell ds-fleet-pending\" aria-label=\"Customer 78: pending\"></button><button type=\"button\" class=\"ds-fleet-cell ds-fleet-pending\" aria-label=\"Customer 79: pending\"></button><button type=\"button\" class=\"ds-fleet-cell ds-fleet-pending\" aria-label=\"Customer 80: pending\"></button><button type=\"button\" class=\"ds-fleet-cell ds-fleet-pending\" aria-label=\"Customer 81: pending\"></button><button type=\"button\" class=\"ds-fleet-cell ds-fleet-pending\" aria-label=\"Customer 82: pending\"></button><button type=\"button\" class=\"ds-fleet-cell ds-fleet-pending\" aria-label=\"Customer 83: pending\"></button><button type=\"button\" class=\"ds-fleet-cell ds-fleet-pending\" aria-label=\"Customer 84: pending\"></button><button type=\"button\" class=\"ds-fleet-cell ds-fleet-pending\" aria-label=\"Customer 85: pending\"></button><button type=\"button\" class=\"ds-fleet-cell ds-fleet-pending\" aria-label=\"Customer 86: pending\"></button><button type=\"button\" class=\"ds-fleet-cell ds-fleet-pending\" aria-label=\"Customer 87: pending\"></button><button type=\"button\" class=\"ds-fleet-cell ds-fleet-pending\" aria-label=\"Customer 88: pending\"></button><button type=\"button\" class=\"ds-fleet-cell ds-fleet-pending\" aria-label=\"Customer 89: pending\"></button><button type=\"button\" class=\"ds-fleet-cell ds-fleet-pending\" aria-label=\"Customer 90: pending\"></button><button type=\"button\" class=\"ds-fleet-cell ds-fleet-pending\" aria-label=\"Customer 91: pending\"></button><button type=\"button\" class=\"ds-fleet-cell ds-fleet-pending\" aria-label=\"Customer 92: pending\"></button><button type=\"button\" class=\"ds-fleet-cell ds-fleet-pending\" aria-label=\"Customer 93: pending\"></button><button type=\"button\" class=\"ds-fleet-cell ds-fleet-pending\" aria-label=\"Customer 94: pending\"></button><button type=\"button\" class=\"ds-fleet-cell ds-fleet-pending\" aria-label=\"Customer 95: pending\"></button><button type=\"button\" class=\"ds-fleet-cell ds-fleet-pending\" aria-label=\"Customer 96: pending\"></button></div><p class=\"ds-fleet-readout\"><span class=\"ds-fleet-dot\"></span><strong>Dune Freight</strong><code>ws_8f3c2a71</code><span>Running</span><code>1.2.0</code></p></div>",
+      "css": ".ds-fleet { display: flex; flex-direction: column; gap: 12px; max-width: 420px; font-family: var(--font-sans, \"Schibsted Grotesk Variable\", \"Segoe UI\", system-ui, sans-serif); } .ds-fleet-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(12px, 1fr)); gap: 3px; } .ds-fleet-cell { aspect-ratio: 1; width: 100%; padding: 0; border: 0; border-radius: 0; cursor: pointer; transition: opacity 240ms cubic-bezier(0.16, 1, 0.3, 1), transform 240ms cubic-bezier(0.16, 1, 0.3, 1), background-color 240ms cubic-bezier(0.16, 1, 0.3, 1); } .ds-fleet-cell:hover, .ds-fleet-cell:focus-visible { position: relative; z-index: 1; transform: scale(1.25); } .ds-fleet-cell:focus-visible { outline: 2px solid var(--blue); outline-offset: 1px; } .ds-fleet-healthy { background: var(--healthy-solid); } .ds-fleet-running { background: var(--running-solid); animation: ds-fleet-pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite; } .ds-fleet-warning { background: linear-gradient(135deg, var(--attention-solid) 50%, var(--attention-bg) 50%); box-shadow: inset 0 0 0 1px var(--attention-solid); } .ds-fleet-failed { background: var(--critical-bg); box-shadow: inset 0 0 0 3px var(--critical-solid); } .ds-fleet-paused { background: var(--neutral-solid); } .ds-fleet-skipped { background: var(--neutral-bg); box-shadow: inset 0 0 0 1px var(--neutral-line); } .ds-fleet-pending { background: var(--cell-idle); } .ds-fleet-unknown { background-image: repeating-linear-gradient(135deg, var(--neutral-solid) 0 1.5px, transparent 1.5px 5px); box-shadow: inset 0 0 0 1px var(--neutral-line); } .ds-fleet-front { position: relative; z-index: 1; transform: scale(1.25); background: var(--brand); } .ds-fleet-readout { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; min-height: 24px; margin: 0; font-size: 0.8125rem; line-height: 1.4; color: var(--ink-muted); } .ds-fleet-readout strong { font-weight: 500; color: var(--ink); } .ds-fleet-readout code { font-family: var(--font-mono, \"Cascadia Mono Variable\", \"Cascadia Mono\", ui-monospace, Menlo, Consolas, monospace); font-size: 0.8125rem; font-variant-numeric: tabular-nums; } .ds-fleet-dot { width: 10px; height: 10px; border-radius: 9999px; background: var(--running-solid); } @keyframes ds-fleet-pulse { 50% { opacity: 0.5; } } @media (prefers-reduced-motion: reduce) { .ds-fleet-running { animation: none; } .ds-fleet-cell { transition: none; } }"
+    },
+    {
+      "name": "Wave Track",
+      "kind": "custom",
+      "refersTo": "wave-track-bar",
+      "description": "A rollout as waves sized on a log scale. Ink fills as customers finish; a running wave marches in blue with a yellow cell at its front.",
+      "html": "<ol class=\"ds-wave\"><li class=\"ds-wave-seg ds-wave-done\" style=\"flex-grow: 2.00\"><div class=\"ds-wave-head\"><span class=\"ds-wave-label\"><code>1</code> Canary</span><code>1/1</code></div><div class=\"ds-wave-bar\" role=\"progressbar\" aria-label=\"Wave 1, Canary\" aria-valuemin=\"0\" aria-valuemax=\"1\" aria-valuenow=\"1\"><span class=\"ds-wave-fill\" style=\"width: 100%\"></span></div><span class=\"ds-wave-state\">Done</span></li><li class=\"ds-wave-seg ds-wave-done\" style=\"flex-grow: 3.58\"><div class=\"ds-wave-head\"><span class=\"ds-wave-label\"><code>2</code> Early</span><code>5/5</code></div><div class=\"ds-wave-bar\" role=\"progressbar\" aria-label=\"Wave 2, Early\" aria-valuemin=\"0\" aria-valuemax=\"5\" aria-valuenow=\"5\"><span class=\"ds-wave-fill\" style=\"width: 100%\"></span></div><span class=\"ds-wave-state\">Done</span></li><li class=\"ds-wave-seg ds-wave-running\" style=\"flex-grow: 5.70\"><div class=\"ds-wave-head\"><span class=\"ds-wave-label\"><code>3</code> Wide</span><code>14/25</code></div><div class=\"ds-wave-bar\" role=\"progressbar\" aria-label=\"Wave 3, Wide\" aria-valuemin=\"0\" aria-valuemax=\"25\" aria-valuenow=\"14\"><span class=\"ds-wave-fill ds-wave-fill-running\" style=\"width: 56%\"></span><span class=\"ds-wave-failed\" style=\"left: 52%; width: 4%\"></span><span class=\"ds-wave-front\" style=\"left: 56%\"></span></div><span class=\"ds-wave-state\">Running <span class=\"ds-wave-fail\">1 failed</span></span></li><li class=\"ds-wave-seg ds-wave-pending\" style=\"flex-grow: 9.88\"><div class=\"ds-wave-head\"><span class=\"ds-wave-label\"><code>4</code> Remaining</span><code>0/469</code></div><div class=\"ds-wave-bar\" role=\"progressbar\" aria-label=\"Wave 4, Remaining\" aria-valuemin=\"0\" aria-valuemax=\"469\" aria-valuenow=\"0\"><span class=\"ds-wave-fill\" style=\"width: 0%\"></span></div><span class=\"ds-wave-state\">Pending</span></li></ol>",
+      "css": ".ds-wave { display: flex; gap: 12px; margin: 0; padding: 0; list-style: none; max-width: 640px; font-family: var(--font-sans, \"Schibsted Grotesk Variable\", \"Segoe UI\", system-ui, sans-serif); color: var(--ink); } .ds-wave-seg { display: flex; flex-direction: column; gap: 6px; flex-basis: 0; min-width: 5.75rem; } .ds-wave-head { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; } .ds-wave-label { font-size: 0.8125rem; line-height: 1.4; font-weight: 500; white-space: nowrap; } .ds-wave-pending .ds-wave-label { color: var(--ink-muted); } .ds-wave code { font-family: var(--font-mono, \"Cascadia Mono Variable\", \"Cascadia Mono\", ui-monospace, Menlo, Consolas, monospace); font-size: 0.8125rem; font-variant-numeric: tabular-nums; color: var(--ink-muted); } .ds-wave-bar { position: relative; height: 12px; background: var(--mist); } .ds-wave-fill { position: absolute; top: 0; bottom: 0; left: 0; background: var(--ink); transition: width 420ms cubic-bezier(0.16, 1, 0.3, 1); } .ds-wave-fill-running { background: repeating-linear-gradient(90deg, var(--running-solid) 0 4px, var(--running-fg) 4px 8px); animation: ds-wave-march 900ms linear infinite; } .ds-wave-failed { position: absolute; top: 0; bottom: 0; background: var(--critical-solid); } .ds-wave-front { position: absolute; top: 0; bottom: 0; width: 12px; transform: translateX(-50%); background: var(--brand); transition: left 420ms cubic-bezier(0.16, 1, 0.3, 1); } .ds-wave-state { font-size: 0.75rem; line-height: 1.3; letter-spacing: 0.01em; font-weight: 500; } .ds-wave-done .ds-wave-state { color: var(--ink-soft); } .ds-wave-running .ds-wave-state { color: var(--running-fg); } .ds-wave-pending .ds-wave-state { color: var(--ink-muted); } .ds-wave-fail { color: var(--critical-fg); } @keyframes ds-wave-march { to { background-position: 8px 0; } } @media (prefers-reduced-motion: reduce) { .ds-wave-fill-running { animation: none; } }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Fleet Matrix",
+    "overview": "Every customer is a cell. The fleet is a matrix of those cells, and every surface is built from the same unit: square controls, hairline-ruled grids of peers, a dot grid with one dot per customer, a logo made of five squares. An operator looks at 500 customers at once and reads state from shape and colour before reading a single word. The system exists to make that glance truthful.\n\nOne system serves two surfaces. The admin UI is dense and quiet: a near-neutral canvas, ink text, 14px UI type, and colour only where state lives. The landing page uses the same tokens at a different volume: a warmer paper ground, display type at regular weight, pastel fields that own whole regions, and one region given entirely to the signal yellow. Dark mode is a full second set of values under `.dark`, with a deep blue-green ground in place of black.\n\nThe page grammar and motion follow a reference the project owner pinned (split hero with a working product scene, a statement that inks in on scroll, a marquee band, a pinned story whose side panel changes colour, hairline-ruled grids, square buttons, mono labels). The palette comes from the Microsoft data family: Fabric teal as ink, Power BI yellow as the signal, Azure blue for interactive and running. PBI-Ops is independent and not affiliated with Microsoft. The system uses no Microsoft marks, and the formation mark (five squares in a chevron, the lead square yellow) is drawn so it cannot be mistaken for a bar chart or a four-colour window.",
+    "keyCharacteristics": [
+      "The cell is the unit: square controls (0 radius), square grid cells, square markers, ruled matrices with 1px lines.",
+      "Mostly ground and ink. Colour is what is left over, so it reads as a signal.",
+      "State is always tone, icon and label together. Unknown is hatched and dashed and never shown as healthy.",
+      "Flat at rest. Two shadows exist, and only for things that leave the page plane.",
+      "One grotesk for reading, one mono for data.",
+      "Everything decelerates into place. Nothing bounces, nothing loops for decoration, all of it stops under reduced motion."
+    ],
+    "rules": [
+      {
+        "name": "The One Job Rule",
+        "body": "Each hue has one meaning. Ink is structure, yellow is the signal, blue is interactive or running, green is healthy, orange needs a person, red has failed. Never borrow a hue for decoration or for a second meaning.",
+        "section": "colors"
+      },
+      {
+        "name": "The Two Percent Rule",
+        "body": "Inside the app, signal yellow covers under 2% of a screen (a working screen is about 70% canvas and surface, 17% ink, 8% mist, 3% blue, 2% yellow). The landing page may give yellow one whole region, once: the closing call. Yellow is never a warning and never text on a light ground.",
+        "section": "colors"
+      },
+      {
+        "name": "The Three Signals Rule",
+        "body": "A state is always tone, icon and label together. Colour alone never carries meaning. A bare state dot must have visible text next to it.",
+        "section": "colors"
+      },
+      {
+        "name": "The No Knowledge Rule",
+        "body": "Unknown is drawn, not coloured: a diagonal hatch and a dashed border. Stale or missing telemetry is never shown as healthy.",
+        "section": "colors"
+      },
+      {
+        "name": "The Type Role Rule",
+        "body": "Type roles are `type-*` utilities (`type-display` to `type-label`, plus `type-data`), not `text-*`. shadcn's `cn` merges classes and would read an unknown `text-*` as a colour and drop the real text colour beside it. An element carries exactly one type role; each button size carries exactly one, and the base button string carries none.",
+        "section": "typography"
+      },
+      {
+        "name": "The Two Line Cadence Rule",
+        "body": "A display or headline heading is a regular-weight (400) line followed by a semibold (600) line, set with `<strong>` inside the same heading. The semibold half carries the point.",
+        "section": "typography"
+      },
+      {
+        "name": "The Data Is Mono Rule",
+        "body": "If a value is something an operator might copy, compare or sort (a workspace ID, a hash, a version, a count), it is set in `type-data`. On the landing page the mono also sets navigation links, list labels and the terminal. Columns of numbers opt in to tabular numerals with `data-numeric`; prose never does.",
+        "section": "typography"
+      },
+      {
+        "name": "The Flat At Rest Rule",
+        "body": "Cards, tables, inputs and buttons have no shadow. A hairline does the separating. Hover changes colour, never elevation.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Two Shadows Rule",
+        "body": "Only `raise` and `float` exist. Tailwind's stock shadow names are remapped onto them (`shadow-2xs` and `shadow-xs` to none, `shadow-sm` to raise, `shadow-md` and above to float), so a shadcn component added later stays on-system without edits.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Square Where You Act Rule",
+        "body": "If it responds to a press or takes input, its radius is 0. Do not round a button to make it friendlier; the system's warmth comes from the paper ground and the type, not from corners.",
+        "section": "shapes"
+      },
+      {
+        "name": "The Dimmed, Never Invisible Rule",
+        "body": "A scroll-triggered entrance starts at 0.28 opacity, not 0, so a page that is printed, captured or read before its observers fire still shows everything. Entrances in the first viewport use the CSS `rise` animation on load and never wait on an observer.",
+        "section": "components"
+      },
+      {
+        "name": "The Still Rule",
+        "body": "All motion respects `prefers-reduced-motion`, and `?motion=off` sets `data-motion=\"off\"` on the root to settle every animation for captures. With motion off, scenes rest on their finished state and nothing is hidden.",
+        "section": "components"
+      }
+    ],
+    "dos": [
+      "Do build from the cell: square controls (0 radius), ruled matrices with 1px `line` gaps, square 8px to 10px markers.",
+      "Do show every state with `StatusBadge` (tone, icon, label). Use `StatusDot` only next to visible text.",
+      "Do draw unknown with the hatch and a dashed border, and use an Empty State for empty, failed-to-load and unsupported regions.",
+      "Do use the token utilities (`bg-ink`, `text-ink-soft`, `border-line`). Run `node packages/ui/scripts/check-contrast.mjs` after changing any colour; every pair must pass (4.5:1 for text, 3:1 for solids).",
+      "Do set type with one `type-*` role per element, and set IDs, hashes, versions and counts in `type-data`.",
+      "Do write display and headline headings as a regular line followed by a semibold line.",
+      "Do keep the app on `canvas` with yellow under 2% of the screen, and the landing page on `paper` with fields owning whole regions.",
+      "Do use `raise` for a sheet inside a vignette and `float` for anything that overlays the page. Nothing else gets a shadow.",
+      "Do use `Reveal` for scroll entrances, stagger siblings by 60ms, and check the page with `?motion=off`.",
+      "Do label simulated data as simulated."
+    ],
+    "donts": [
+      "Don't use any Microsoft logo or mark, or draw the formation mark as a bar chart or a four-colour window. PBI-Ops is independent and not affiliated with Microsoft.",
+      "Don't reproduce the reference site. Its grammar and motion are the model; the palette, the cell motif, the mark and the content are PBI-Ops's own.",
+      "Don't use yellow as a warning, as text on a light ground, or on more than 2% of an app screen. Warnings are orange.",
+      "Don't use red for anything but failure and destructive actions.",
+      "Don't show stale, missing or unsupported state as healthy, and don't let colour alone carry a state.",
+      "Don't round a control. Only state dots and the switch are round.",
+      "Don't add a third shadow, or put a shadow on a card, table, input or button at rest.",
+      "Don't name a type utility `text-*`, and don't put two type roles on one element.",
+      "Don't start a scroll entrance from 0 opacity, bounce anything, or loop an animation that does not show work in progress.",
+      "Don't use a pastel field as a region inside the app. In the app a field is a tag or a selected row.",
+      "Don't write a raw colour value in a component."
+    ]
+  }
+}

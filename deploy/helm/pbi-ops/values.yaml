@@ -1,0 +1,109 @@
+# PBI-Ops runs as one server against one PostgreSQL database. Every setting below maps to an environment
+# variable described in docs/configuration.md.
+
+image:
+  # The image each release publishes.
+  repository: ghcr.io/alex-janjic/pbi-ops
+  # Defaults to the chart's appVersion.
+  tag: ""
+  pullPolicy: IfNotPresent
+
+imagePullSecrets: []
+
+nameOverride: ""
+fullnameOverride: ""
+
+# PostgreSQL is not part of this chart: use a managed database, or one your cluster already runs.
+database:
+  # A connection string, kept in a Secret this chart creates, for example
+  # "Host=postgres;Port=5432;Database=pbiops;Username=pbiops;Password=...;SSL Mode=Require".
+  connectionString: ""
+  # Or the name of a Secret you created yourself, and its key. Takes precedence over connectionString.
+  existingSecret: ""
+  existingSecretKey: connection-string
+
+# The address people open PBI-Ops at. Alerts link back to it.
+publicUrl: ""
+
+# The code that must be entered to create the owner account. Empty: a random one is printed in the log.
+setupCode: ""
+
+# The most any connection may do: On, ManagedOnly or Off. Off keeps the whole server read-only.
+writesMode: "On"
+
+powerBi:
+  # Sign in to Power BI as the pod's identity. On AKS, Azure Workload Identity is used when it is set up
+  # through the service account below; elsewhere on Azure, the managed identity of the node.
+  managedIdentity:
+    enabled: false
+    # The client ID of a user-assigned identity, or of the app the federated credential belongs to.
+    clientId: ""
+  # A service principal whose secret lives in a Secret with the keys tenant-id, client-id and client-secret.
+  servicePrincipal:
+    existingSecret: ""
+
+# Mail server for email alerts. The user name and password come from a Secret with the keys username and password.
+email:
+  smtp:
+    host: ""
+    port: 587
+    security: StartTls
+    from: ""
+    existingSecret: ""
+
+# Single sign-on with OpenID Connect. The client secret comes from a Secret with the key client-secret.
+oidc:
+  authority: ""
+  clientId: ""
+  displayName: ""
+  # Viewer or Operator: create an account with that role for someone who signs in and is not on the team.
+  autoProvision: ""
+  existingSecret: ""
+
+metrics:
+  # Serve Prometheus metrics at /metrics. Counts only, never a name.
+  enabled: true
+  # A Secret with a bearer token a scrape must send. Empty: no token is asked for.
+  token:
+    existingSecret: ""
+    key: token
+  serviceMonitor:
+    # Needs the Prometheus Operator's ServiceMonitor resource in the cluster.
+    enabled: false
+    interval: 60s
+    labels: {}
+
+# Any other setting, as name/value pairs or valueFrom, for example Logging__LogLevel__Default.
+extraEnv: []
+
+serviceAccount:
+  create: true
+  name: ""
+  # For Azure Workload Identity: azure.workload.identity/client-id: <client id>
+  annotations: {}
+
+podLabels: {}
+podAnnotations: {}
+
+service:
+  type: ClusterIP
+  port: 80
+
+ingress:
+  enabled: false
+  className: ""
+  annotations: {}
+  host: ""
+  # The Secret holding the certificate for the host. Empty: no TLS section.
+  tlsSecretName: ""
+
+resources:
+  requests:
+    cpu: 100m
+    memory: 256Mi
+  limits:
+    memory: 1Gi
+
+nodeSelector: {}
+tolerations: []
+affinity: {}

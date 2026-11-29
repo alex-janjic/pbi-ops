@@ -1,0 +1,55 @@
+name: Something is wrong
+description: PBI-Ops did something it should not have, or did not do what the docs say.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time. Please leave out customer names, workspace names, tenant IDs and anything else from your estate that should stay private.
+
+        Found a security problem? Do not open an issue: report it privately as [SECURITY.md](https://github.com/alex-janjic/pbi-ops/blob/main/SECURITY.md) describes.
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: Shown at the bottom of the rail, next to "Server connected".
+      placeholder: "1.0.0"
+    validations:
+      required: true
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where
+      options:
+        - Admin app
+        - Command line
+        - Host API
+        - MCP server
+        - GitHub Action
+        - Helm chart or container
+        - Landing page or docs
+    validations:
+      required: true
+  - type: dropdown
+    id: estate
+    attributes:
+      label: Estate
+      description: Against what PBI-Ops was running.
+      options:
+        - A real Power BI tenant
+        - The demo fleet
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you did, what you saw, and what you expected instead.
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Log lines or the API receipt
+      description: Optional. The server log or the API receipt screen around the moment it happened, with private names removed.
+      render: text

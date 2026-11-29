@@ -1,0 +1,25 @@
+name: An idea or a missing piece
+description: Something PBI-Ops should do, or do differently, for the way you run your fleet.
+labels: ["idea"]
+body:
+  - type: markdown
+    attributes:
+      value: Ideas are most useful when they say how you work today. Please leave out anything from your estate that should stay private.
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      placeholder: "1.0.0"
+  - type: textarea
+    id: today
+    attributes:
+      label: How you do it today
+      description: The task, how many customers or workspaces it touches, and what makes it slow or risky.
+    validations:
+      required: true
+  - type: textarea
+    id: wish
+    attributes:
+      label: What you would like PBI-Ops to do
+    validations:
+      required: true

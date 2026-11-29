@@ -1,0 +1,19 @@
+node_modules/
+dist/
+*.tsbuildinfo
+.DS_Store
+.vite/
+.impeccable/config.local.json
+
+# .NET
+bin/
+obj/
+*.user
+TestResults/
+
+# Local-only material: captured snapshots, real customer names, notes. Never committed.
+.local/
+
+# Playwright
+test-results/
+playwright-report/

@@ -1,0 +1,13 @@
+apiVersion: v2
+name: pbi-ops
+description: PBI-Ops, the control plane for Power BI at scale. One server; bring your own PostgreSQL.
+type: application
+version: 1.0.0
+appVersion: "1.0.0"
+home: https://pbiops.app
+sources:
+  - https://github.com/alex-janjic/pbi-ops
+keywords:
+  - power-bi
+  - fabric
+kubeVersion: ">=1.29.0-0"

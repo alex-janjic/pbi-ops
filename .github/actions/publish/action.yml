@@ -1,0 +1,123 @@
+name: Publish to PBI-Ops
+description: >-
+  Uploads a report file (.rdl or .pbix) to a PBI-Ops server as a new release of a catalog item, and writes a
+  rollout of it. With apply, the rollout is started and, with wait, followed until it stops.
+author: PBI-Ops
+
+inputs:
+  url:
+    description: The PBI-Ops server, for example https://fleet.example.com.
+    required: true
+  api-key:
+    description: An API key that may manage, created in PBI-Ops under Integrations. Pass it from a secret.
+    required: true
+  file:
+    description: The report file to upload, relative to the workspace.
+    required: true
+  item:
+    description: The catalog item it is a release of. Defaults to the file name without its extension.
+    required: false
+    default: ""
+  version:
+    description: What to call this version, for example the build number. Defaults to the next free whole number.
+    required: false
+    default: ""
+  environment:
+    description: The environment the rollout goes to, by name. Required when customers live in more than one.
+    required: false
+    default: ""
+  target:
+    description: Who gets it. "have" (the customers that have the report), "everyone", or "expected" (those that should have it).
+    required: false
+    default: have
+  pause-after-first-wave:
+    description: Stop after the first wave until a person continues it in PBI-Ops.
+    required: false
+    default: "true"
+  apply:
+    description: Start the rollout. Otherwise it is written and waits for someone to apply it in PBI-Ops.
+    required: false
+    default: "false"
+  confirm:
+    description: >-
+      On a real Power BI estate, what the plan changes: the workspace's name, or "N workspaces". Applying is
+      refused when it does not match, which also stops a rollout that reaches more workspaces than expected.
+    required: false
+    default: ""
+  wait:
+    description: With apply, wait until the rollout stops. The step fails when it failed or was stopped.
+    required: false
+    default: "true"
+  timeout:
+    description: How many seconds to wait, at most.
+    required: false
+    default: "3600"
+
+outputs:
+  release-id:
+    description: The ID of the uploaded release.
+    value: ${{ steps.upload.outputs.release-id }}
+  plan-id:
+    description: The ID of the rollout plan.
+    value: ${{ steps.rollout.outputs.plan-id }}
+
+runs:
+  using: composite
+  steps:
+    - uses: actions/setup-dotnet@v6
+      with:
+        global-json-file: ${{ github.action_path }}/../../../global.json
+
+    # The command line is built from this action's own source, so it is always the version that matches the action.
+    - name: Build the PBI-Ops command line
+      shell: bash
+      env:
+        ROOT: ${{ github.action_path }}/../../..
+      run: |
+        dotnet build "$ROOT/apps/cli/PbiOps.Cli.csproj" --configuration Release --nologo --verbosity quiet --output "$RUNNER_TEMP/pbi-ops-cli"
+        echo "PBIOPS_CLI=$RUNNER_TEMP/pbi-ops-cli/pbi-ops.dll" >> "$GITHUB_ENV"
+
+    - name: Upload the release
+      id: upload
+      shell: bash
+      env:
+        PBIOPS_URL: ${{ inputs.url }}
+        PBIOPS_API_KEY: ${{ inputs.api-key }}
+        FILE: ${{ inputs.file }}
+        ITEM: ${{ inputs.item }}
+        LABEL: ${{ inputs.version }}
+      run: |
+        args=(release upload "$FILE")
+        if [ -n "$ITEM" ]; then args+=(--item "$ITEM"); fi
+        if [ -n "$LABEL" ]; then args+=(--label "$LABEL"); fi
+        id=$(dotnet "$PBIOPS_CLI" "${args[@]}")
+        echo "release-id=$id" >> "$GITHUB_OUTPUT"
+
+    - name: Write the rollout
+      id: rollout
+      shell: bash
+      env:
+        PBIOPS_URL: ${{ inputs.url }}
+        PBIOPS_API_KEY: ${{ inputs.api-key }}
+        RELEASE: ${{ steps.upload.outputs.release-id }}
+        ENVIRONMENT: ${{ inputs.environment }}
+        TARGET: ${{ inputs.target }}
+        PAUSE: ${{ inputs.pause-after-first-wave }}
+        APPLY: ${{ inputs.apply }}
+        CONFIRM: ${{ inputs.confirm }}
+        WAIT: ${{ inputs.wait }}
+        TIMEOUT: ${{ inputs.timeout }}
+      run: |
+        args=(rollout "$RELEASE" --target "$TARGET")
+        if [ -n "$ENVIRONMENT" ]; then args+=(--environment "$ENVIRONMENT"); fi
+        if [ "$PAUSE" = "true" ]; then args+=(--pause-after-first-wave); fi
+        dotnet "$PBIOPS_CLI" "${args[@]}" > "$RUNNER_TEMP/pbi-ops-plan"
+        plan=$(cat "$RUNNER_TEMP/pbi-ops-plan")
+        echo "plan-id=$plan" >> "$GITHUB_OUTPUT"
+
+        if [ "$APPLY" = "true" ]; then
+          apply=(apply "$plan" --timeout "$TIMEOUT")
+          if [ -n "$CONFIRM" ]; then apply+=(--confirm "$CONFIRM"); fi
+          if [ "$WAIT" = "true" ]; then apply+=(--wait); fi
+          dotnet "$PBIOPS_CLI" "${apply[@]}"
+        fi
